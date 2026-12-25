@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <meta name="description" content="Electrical and mechanical contributions to Duke AERO Liquid Propulsion, including actuation electronics, engine sensing, and quick-disconnect mechanisms.">
+  <title>Liquid Propulsion Systems — David John</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html#top"><span class="wordmark-mark">DJ</span><span>DAVID JOHN <small>/ ENGINEERING</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#experience">Experience</a><a class="nav-contact" href="mailto:david.john@duke.edu">Get in touch <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="case-hero section-wrap">
+      <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
+      <p class="eyebrow">ELECTRICAL + MECHANICAL / DUKE AERO / LIQUID PROPULSION</p>
+      <h1>Electrical and mechanical work for liquid propulsion.</h1>
+      <p class="case-dek">I’m on both the electrical and mechanical teams. My electrical contributions include PCB layout/routing for the Prometheus actuation board, selected schematic and component work on the ENO V2.0 sampling board, and its PCB mount. Mechanically, I specified quick-disconnect interfaces and adjusted fluid-QD and assembly geometry.</p>
+      <div class="case-tags"><span>SCHEMATIC DESIGN</span><span>PCB LAYOUT</span><span>ENGINE SENSING</span><span>QUICK DISCONNECTS</span><span>MECHANISM TESTING</span></div>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Electrical and mechanical team contributor</dd></div><div><dt>Team</dt><dd>Duke AERO · Liquid Propulsion</dd></div><div><dt>Dates</dt><dd>Feb 2026–present</dd></div><div><dt>Status</dt><dd>Board design, quick-disconnect testing, and deluge documentation</dd></div></dl>
+      <nav class="case-toc" aria-label="On this page">
+        <p class="eyebrow">ON THIS PAGE</p>
+        <ol>
+          <li><a href="#board-title"><span aria-hidden="true">01</span>Actuation board</a></li>
+          <li><a href="#power-title"><span aria-hidden="true">02</span>Power conversion</a></li>
+          <li><a href="#board-views-title"><span aria-hidden="true">03</span>3D board views</a></li>
+          <li><a href="#qd-title"><span aria-hidden="true">04</span>Quick disconnects</a></li>
+          <li><a href="#deluge-title"><span aria-hidden="true">05</span>Deluge documentation</a></li>
+          <li><a href="#sampling-title"><span aria-hidden="true">06</span>Engine sampling</a></li>
+        </ol>
+      </nav>
+    </section>
+    <div class="case-content section-wrap">
+      <section class="case-section" aria-labelledby="board-title">
+        <div class="case-section-heading"><p class="eyebrow">01 / ACTUATION BOARD</p><div><h2 id="board-title">Route a shared actuation design into a board.</h2><p>The Prometheus board supports fuel-mixing pumps and prelaunch line-disconnect mechanisms. I collaborated with Aiden Khanna on component specification—including the servos—and the schematic. Ben Wang handled the buck-converter section. I worked on PCB placement and trace routing, including connector models; Aiden entered most of the component models, and team lead Michael Danley reviewed and adjusted the layout. The board is still awaiting bring-up.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-pcb-top-routing.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-pcb-top-routing.png" alt="Updated top-layer routing view of the Duke AERO Prometheus actuator board PCB" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">UPDATED PCB / TOP-LAYER ROUTING</span><span>Latest routed layout for pump and line-disconnect actuation. Open image to zoom.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-pcb-bottom-routing.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-pcb-bottom-routing.png" alt="Updated bottom-layer routing view of the Duke AERO Prometheus actuator board PCB" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">UPDATED PCB / BOTTOM-LAYER ROUTING</span><span>Opposite routing layer of the updated board layout. Open image to zoom.</span></figcaption></figure>
+        </div>
+        <div class="case-gallery two-up case-gallery-spaced">
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-pcb.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-pcb.png" alt="Earlier routed PCB layout for a Duke AERO Prometheus actuation board, with control electronics, connectors, and a central microcontroller footprint" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">EARLIER PCB REVISION</span><span>Previous layout state for comparison. Open image to zoom.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-schematic-overview.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-schematic-overview.png" alt="Overview of the multi-sheet actuation board schematic, showing microcontroller, power, driver, and connector sections" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">SCHEMATIC / SYSTEM OVERVIEW</span><span>Multi-sheet view of the board’s main electrical functions. Open image to zoom.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="case-section" aria-labelledby="power-title">
+        <div class="case-section-heading"><p class="eyebrow">02 / POWER CONVERSION</p><div><h2 id="power-title">Integrate the power stages with actuation.</h2><p>The buck-converter section was developed by Ben Wang and integrated into the shared board design. My contribution centered on placement, connector modeling, and routing around the board’s power and actuation interfaces. The schematic and 3D views document the design state; board-level validation is still pending.</p></div></div>
+        <div class="case-gallery two-up"><figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-power-schematic.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-power-schematic.png" alt="Buck converter schematic detail with switching regulator, inductance, feedback resistors, and input and output capacitors" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">SCHEMATIC DETAIL / SWITCHING REGULATOR</span><span>Power-conversion circuitry shown at a larger scale. Open image to zoom.</span></figcaption></figure></div>
+      </section>
+      <section class="case-section" aria-labelledby="board-views-title">
+        <div class="case-section-heading"><p class="eyebrow">03 / 3D BOARD VIEWS</p><div><h2 id="board-views-title">Inspecting the assembled layout.</h2><p>These Altium 3D views show the actuator board from multiple angles, including component placement, connectors, and the back-side board artwork.</p></div></div>
+        <div class="case-gallery">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/aero-actuator-3d-top.png" alt="Top-facing 3D render of the green Duke AERO actuator board showing its control electronics and connectors" loading="lazy" decoding="async"></div><figcaption><span class="mono">ALTIUM / COMPONENT SIDE</span><span>Board components and connector positions.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/aero-actuator-3d-angle.png" alt="Angled 3D render of the Duke AERO actuator PCB assembly" loading="lazy" decoding="async"></div><figcaption><span class="mono">ALTIUM / ASSEMBLY VIEW</span><span>Oblique view showing board height and mounted control module.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/aero-actuator-3d-back.png" alt="Back-side 3D render of the Duke AERO actuator PCB with board artwork and attribution" loading="lazy" decoding="async"></div><figcaption><span class="mono">ALTIUM / REAR-SIDE DETAIL</span><span>Back-side copper and board attribution artwork.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="case-section" aria-labelledby="qd-title">
+        <div class="case-section-heading"><p class="eyebrow">04 / QUICK-DISCONNECT MECHANISMS</p><div><h2 id="qd-title">Make the disconnects survive alignment, pull, and clearance constraints.</h2><p>On the mechanical team, I contribute to both fluid and electrical quick disconnects used before launch. I specified the electrical QD connection, angle, and position, and adjusted the fluid QD to fit the same assembly constraints. For the electrical disconnect, I worked through how to mount an XT60 panel connector so release force is carried by the structure rather than the wire leads, comparing a panel opening with a screw-fastened bracket. I also supported component specification and mechanism testing in the assembly context. Release-force and cycle-life testing remain pending.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-qd-tank-assembly-cad.jpg" target="_blank" rel="noreferrer"><img src="../assets/images/aero-qd-tank-assembly-cad.jpg" alt="CAD assembly showing liquid propulsion tanks with quick-disconnect mechanisms mounted near the tank interfaces" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">QUICK DISCONNECTS / TANK ASSEMBLY</span><span>Assembly context for the fluid and electrical connections. Open image to zoom.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-qd-mechanism-cad.jpg" target="_blank" rel="noreferrer"><img src="../assets/images/aero-qd-mechanism-cad.jpg" alt="CAD close-up of a quick-disconnect mechanism and its supporting bracket" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">QUICK DISCONNECT / MECHANISM DETAIL</span><span>Close-up view of the supporting mechanism and mounting geometry. Open image to zoom.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="case-section" id="deluge-documentation" aria-labelledby="deluge-title">
+        <div class="case-section-heading"><p class="eyebrow">05 / DELUGE PROCESS DOCUMENTATION</p><div><h2 id="deluge-title">Document the operating sequence for a future implementation.</h2><p>I authored the process documentation for AERO’s deluge system. This work defines the intended operating sequence and handoff logic; it has no hardware implementation yet. Another engineer is advancing the implementation.</p></div></div>
+        <div class="case-review-grid"><div><span class="mono">DOCUMENTED</span><p>Operating states, sequence intent, and the distinction between commanded actions and confirmed physical behavior.</p></div><div><span class="mono">CURRENT STATUS</span><p>Documentation complete for handoff; implementation and system validation remain in progress with another engineer.</p></div></div>
+      </section>
+      <section class="case-section" aria-labelledby="sampling-title">
+        <div class="case-section-heading"><p class="eyebrow">06 / ENO V2.0 ENGINE SAMPLING</p><div><h2 id="sampling-title">Bring engine measurements to the control stack.</h2><p>I worked with Andrew Chen and Michael Danley on the ENO ECU V2.0 sampling board. My scope was selected schematic sections, specifying compatible thermocouples, and designing the PCB mount; Andrew and Michael completed the remaining board work. Sensor calibration and engine-test validation remain ahead.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-eno-sampling-pcb.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-eno-sampling-pcb.png" alt="Duke AERO ENO ECU V2.0 sampling board PCB layout labeled with pressure sensor, thermocouple, and load-cell connections" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">ENO ECU V2.0 / SAMPLING BOARD</span><span>PCB layout for engine temperature, pressure, and load-cell sensing. Open image to zoom.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-liquid-engine-test-setup.jpg" target="_blank" rel="noreferrer"><img src="../assets/images/aero-liquid-engine-test-setup.jpg" alt="Older Duke AERO liquid propulsion test setup with tubing, valves, instrumentation, and electronics boards" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">LIQUID PROPULSION / EARLIER TEST SETUP</span><span>My avionics mount is attached at the side; the nearest board in view is the sampling board. Open image to zoom.</span></figcaption></figure>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>

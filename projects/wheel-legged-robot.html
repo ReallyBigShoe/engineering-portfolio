@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <meta name="description" content="Fusion 360 CAD and MuJoCo simulation of a wheel-legged robot by David John.">
+  <title>Wheel-Legged Robot — David John</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html#top"><span class="wordmark-mark">DJ</span><span>DAVID JOHN <small>/ ENGINEERING</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#experience">Experience</a><a class="nav-contact" href="mailto:david.john@duke.edu">Get in touch <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="case-hero section-wrap">
+      <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
+      <p class="eyebrow">ROBOTICS / CAD + SIMULATION</p>
+      <h1>A wheel-legged robot, from geometry to motion.</h1>
+      <p class="case-dek">I designed a wheel-legged robot in Fusion 360 and built a corresponding model in MuJoCo. The simulation let me carry the CAD geometry into a control environment and investigate how the robot could transition between wheeled and legged movement.</p>
+      <div class="case-tags"><span>FUSION 360</span><span>MUJOCO</span><span>ROBOT CONTROL</span></div>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Mechanical CAD, simulation model, and controller development</dd></div><div><dt>Team</dt><dd>Duke General Robotics Lab · getting-started project</dd></div><div><dt>Dates</dt><dd>Completed Aug 2026</dd></div><div><dt>Status</dt><dd>CAD-derived MuJoCo behaviors demonstrated in simulation</dd></div></dl>
+    </section>
+    <div class="case-content section-wrap">
+      <section class="case-section" aria-labelledby="model-title">
+        <div class="case-section-heading"><p class="eyebrow">01 / MODELING</p><div><h2 id="model-title">Make the simulation reflect the design.</h2><p>I used the CAD assembly as the basis for a MuJoCo model, accounting for link geometry, joints, mass, inertia, and center of mass so the simulated robot behaved more like the intended mechanism.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/wheel-legged-fusion.png" alt="Wheel-legged robot CAD assembly open in Fusion 360" loading="lazy" decoding="async"></div><figcaption><span class="mono">FUSION 360 / MECHANICAL DESIGN</span><span>CAD assembly used to define the robot’s geometry.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/wheel-legged-mujoco.png" alt="Wheel-legged robot model loaded in the MuJoCo physics simulator" loading="lazy" decoding="async"></div><figcaption><span class="mono">MUJOCO / SIMULATION MODEL</span><span>Simulation environment for testing movement and control.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="case-section" aria-labelledby="control-title">
+        <div class="case-section-heading"><p class="eyebrow">02 / CONTROL EXPLORATION</p><div><h2 id="control-title">Explore more than one gait.</h2><p>I implemented wheeled driving and differential-wheel turning, plus legged controllers using reciprocal strut-like motions with PD wheel-angle holding. In MuJoCo I reproduced load transfer, three-point support, wheel lift and replant, and continuous forward and backward legged locomotion.</p></div></div>
+        <p class="project-resources"><a class="source-link" href="https://github.com/ReallyBigShoe/General-Robotics-Lab-Getting-started-project-" target="_blank" rel="noopener noreferrer" aria-label="View robot simulation code on GitHub (opens in a new tab)">View robot simulation code on GitHub <span aria-hidden="true">↗</span></a></p>
+        <div class="case-gallery two-up case-gallery-spaced">
+          <figure class="case-figure"><div class="case-image"><video controls preload="metadata" playsinline aria-label="MuJoCo wheel-legged robot simulation running on a computer"><source src="../assets/videos/wheel-legged-mujoco.mp4" type="video/mp4">Your browser does not support embedded video.</video></div><figcaption><span class="mono">MUJOCO / SIMULATION VIDEO</span><span>Recorded simulation footage showing the CAD-derived robot model in motion.</span></figcaption></figure>
+        </div>
+        <p class="case-note">The demonstrated behaviors are MuJoCo simulations based on CAD-derived geometry; a physical prototype has not been built.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>

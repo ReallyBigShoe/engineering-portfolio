@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <meta name="description" content="David John's magnetic levitation project: a four-coil printed housing, three Hall-sensor mounts, PID feedback control, and iterative H-bridge driver development.">
+  <title>Magnetic Levitation Control — David John</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html#top"><span class="wordmark-mark">DJ</span><span>DAVID JOHN <small>/ ENGINEERING</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#experience">Experience</a><a class="nav-contact" href="mailto:david.john@duke.edu">Get in touch <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="case-hero section-wrap">
+      <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
+      <p class="eyebrow">INDEPENDENT PROJECT / POWER ELECTRONICS + CONTROL</p>
+      <h1>Building a magnetic levitation control system.</h1>
+      <p class="case-dek">I designed a four-coil housing with three Hall-sensor mounts and developed the electronics around a PID feedback loop. The project combines the printed mechanical assembly, coil design, and a bidirectional MOSFET driver.</p>
+      <div class="case-tags"><span>HALL SENSING</span><span>PID CONTROL</span><span>4 COILS</span><span>H-BRIDGE</span></div>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Housing, coil, driver, and control development</dd></div><div><dt>Team</dt><dd>Independent project</dd></div><div><dt>Status</dt><dd>Printed housing and driver prototypes; system characterization ongoing</dd></div></dl>
+    </section>
+    <div class="case-content section-wrap">
+      <section class="case-section" aria-labelledby="goal-title">
+        <div class="case-section-heading"><p class="eyebrow">01 / CONTROL ARCHITECTURE</p><div><h2 id="goal-title">Hall feedback closes the loop.</h2><p>Hall-sensor feedback feeds a PID loop, which commands the coils through the driver. The full H-bridge supports current in either direction. The housing and driver prototypes are built; levitation performance remains under characterization.</p></div></div>
+        <p class="project-resources"><a class="source-link" href="https://github.com/ReallyBigShoe/maglev-controller" target="_blank" rel="noopener noreferrer" aria-label="View development code on GitHub (opens in a new tab)">View development code on GitHub <span aria-hidden="true">↗</span></a></p>
+        <p class="code-snapshot-note">Early control skeleton: Hall-position feedback and the outer levitation loop are not implemented in this code snapshot.</p>
+        <div class="maglev-status-panel"><div class="maglev-illustration"><svg viewBox="0 0 520 280" role="img" aria-labelledby="maglev-title"><title id="maglev-title">Diagram of a coil driver, levitation sensor, and feedback-control loop</title><defs><pattern id="mag-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#c7c4b9" stroke-width=".7"/></pattern></defs><rect width="520" height="280" fill="url(#mag-grid)"/><rect x="45" y="87" width="116" height="78" fill="#d7e2d5" stroke="#1a2925" stroke-width="2"/><text x="62" y="120" fill="#1a2925" font-family="monospace" font-size="12">H-BRIDGE</text><text x="63" y="141" fill="#59655f" font-family="monospace" font-size="9">MOSFET DRIVER</text><path d="M161 126h69m120 0h63" stroke="#e56b45" stroke-width="3"/><path d="m221 119 10 7-10 7m114-14 10 7-10 7" fill="none" stroke="#e56b45" stroke-width="2"/><path d="M247 70h72v18h-72zM255 88v27m56-27v27M235 115h96v13h-96z" fill="#d7e2d5" stroke="#1a2925" stroke-width="2"/><circle cx="283" cy="102" r="8" fill="#e56b45"/><text x="248" y="53" fill="#59655f" font-family="monospace" font-size="9">LEVITATION COIL</text><rect x="389" y="87" width="91" height="78" fill="#ebe8de" stroke="#1a2925" stroke-width="2"/><text x="409" y="119" fill="#1a2925" font-family="monospace" font-size="11">SENSING</text><text x="407" y="140" fill="#59655f" font-family="monospace" font-size="9">+ CONTROL</text><path d="M434 165v43H104v-43" fill="none" stroke="#59655f" stroke-dasharray="5 4" stroke-width="2"/><text x="188" y="229" fill="#59655f" font-family="monospace" font-size="10">HALL FEEDBACK / PID CONTROL</text></svg></div><div class="maglev-status-copy"><p class="mono">STATUS / ACTIVE DEVELOPMENT</p><h3>Housing, sensing, and coil drive</h3><p>The printed assembly holds four coils around three Hall-sensor mounts. Hall feedback feeds a PID loop that actuates the bidirectional coil driver.</p><span class="project-status-pill">MECHANICAL + CONTROL DESIGN</span></div></div>
+      </section>
+      <section class="case-section" aria-labelledby="housing-title">
+        <div class="case-section-heading"><p class="eyebrow">02 / PRINTED HOUSING + SENSOR LAYOUT</p><div><h2 id="housing-title">Four coil tubes, three Hall-sensor mounts.</h2><p>I designed the housing around four tubular coil positions, with three projections between them for Hall sensors. The sensor feedback is used in the PID loop that actuates coil drive. The figures pair the CAD layout with the physical print.</p></div></div>
+        <p class="project-resources"><a class="cad-link" href="https://cad.onshape.com/documents/30d7663503414045566802a2/w/00ac12248827283e32ca0448/e/639414d3a2fdf705735379eb" target="_blank" rel="noopener noreferrer" aria-label="View maglev housing CAD in Onshape (opens in a new tab)">View maglev housing CAD in Onshape <span aria-hidden="true">↗</span></a></p>
+        <div class="case-gallery">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-housing-cad.png" alt="Onshape CAD model of the magnetic levitation housing with four coil tubes and three Hall-sensor projections" loading="lazy" decoding="async"></div><figcaption><span class="mono">HOUSING / CAD MODEL</span><span>Isometric model showing the four coil tubes and three sensor projections.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-housing-top.png" alt="Top view of the magnetic levitation housing CAD model showing four coil openings and three Hall-sensor mounts" loading="lazy" decoding="async"></div><figcaption><span class="mono">HOUSING / TOP LAYOUT</span><span>Top view clarifies the coil and Hall-sensor placement.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-housing-print.jpg" alt="Physical 3D-printed magnetic levitation housing with four coil tubes and three Hall-sensor mounts" loading="lazy" decoding="async"></div><figcaption><span class="mono">HOUSING / PHYSICAL PRINT</span><span>Printed assembly corresponding to the CAD model.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="case-section" aria-labelledby="iterations-title">
+        <div class="case-section-heading"><p class="eyebrow">03 / DRIVER ITERATIONS</p><div><h2 id="iterations-title">Each revision addressed a practical need.</h2><p>The MOSFETs heated considerably, so I added heat sinks. After a bench incident destroyed the Teensy and nearly damaged my laptop, I added diode back-current protection. I then moved from one-direction drive to a full H-bridge: bidirectional current gives more control over coil-field direction for magnets whose orientation or field direction may vary, including spherical ones.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-driver-initial.jpg" alt="Early prototype of the magnetic levitation MOSFET driver on perfboard" loading="lazy" decoding="async"></div><figcaption><span class="mono">REVISION 01 / BASIC DRIVER</span><span>Initial perfboard implementation of the switching circuit.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-driver-heatsinks.jpg" alt="Magnetic levitation driver prototype with MOSFET heat sinks installed" loading="lazy" decoding="async"></div><figcaption><span class="mono">REVISION 02 / HEAT SINKS</span><span>Added after the MOSFETs heated considerably.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-driver-diode-protection.jpg" alt="Driver board prototype with diodes added for back-current protection" loading="lazy" decoding="async"></div><figcaption><span class="mono">REVISION 03 / DIODE PROTECTION</span><span>Back-current protection added after a damaging bench incident.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-driver-hbridge.jpg" alt="Later magnetic levitation driver prototype with full H-bridge circuitry" loading="lazy" decoding="async"></div><figcaption><span class="mono">REVISION 04 / H-BRIDGE</span><span>Bidirectional coil drive for more dynamic field control.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="case-section" aria-labelledby="bench-title">
+        <div class="case-section-heading"><p class="eyebrow">04 / BENCH CHARACTERIZATION</p><div><h2 id="bench-title">Characterizing the IR2110.</h2><p>I used the oscilloscope to check low-side switching, the high-side output, and whether 3.3 V Teensy logic could trigger the IR2110. The high-side output did not rise above the switch node in this setup, so its bootstrap conditions and the usable 3.3 V input threshold remain the next checks.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-ir2110-breadboard.jpg" alt="Breadboard prototype used to characterize the IR2110 half-bridge driver IC" loading="lazy" decoding="async"></div><figcaption><span class="mono">IR2110 / BREADBOARD</span><span>Bench setup for characterizing the half-bridge driver IC.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-ir2110-oscilloscope.jpg" alt="Oscilloscope screen showing a captured waveform during IR2110 driver characterization" loading="lazy" decoding="async"></div><figcaption><span class="mono">IR2110 / OSCILLOSCOPE</span><span>Scope capture from the characterization work.</span></figcaption></figure>
+        </div>
+        <div class="case-review-grid"><div><span class="mono">OBSERVATION</span><p>Low-side switching was visible. The high-side output did not rise above the switch node in the tested setup.</p></div><div><span class="mono">WHAT IT NARROWED DOWN</span><p>Next checks are the floating high-side supply and bootstrap, followed by confirming 3.3 V input compatibility. Full-system levitation testing remains ahead.</p></div></div>
+      </section>
+      <section class="case-section" aria-labelledby="coil-title">
+        <div class="case-section-heading"><p class="eyebrow">05 / COIL DESIGN</p><div><h2 id="coil-title">Concentrating the winding to shape the field.</h2><p>My first coil winding ran along the full length of the iron core. I changed the design to concentrate approximately 1,000 turns into a narrower section, aiming for a higher magnetic-field-strength gradient. The concentrated-winding photo shows the coil partway through winding, not in its final state.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-coil-long-winding.jpg" alt="Iron core with an earlier copper coil winding distributed along much of its length" loading="lazy" decoding="async"></div><figcaption><span class="mono">EARLIER WINDING / LONGER COIL</span><span>Initial approach, with turns spanning more of the iron core.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-coil-concentrated-winding.jpg" alt="Iron core with copper winding concentrated near one end, shown partway through winding" loading="lazy" decoding="async"></div><figcaption><span class="mono">REVISED WINDING / MID-PROCESS</span><span>Approximately 1,000 turns concentrated into a shorter section to pursue a steeper field-strength gradient.</span></figcaption></figure>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>

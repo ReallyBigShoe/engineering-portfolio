@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <meta name="description" content="Duke Electric Vehicles telemetry, radar sensing, and early-stage lane-assist/autonomous vehicle work by David John.">
+  <title>Vehicle Electronics &amp; Autonomy — David John</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html#top"><span class="wordmark-mark">DJ</span><span>DAVID JOHN <small>/ ENGINEERING</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#experience">Experience</a><a class="nav-contact" href="mailto:david.john@duke.edu">Get in touch <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="case-hero section-wrap">
+      <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
+      <p class="eyebrow">VEHICLE ELECTRONICS / DUKE ELECTRIC VEHICLES</p>
+      <h1>Vehicle data, sensing, and a path toward autonomy.</h1>
+      <p class="case-dek">My Duke Electric Vehicles work spans a tested ESP32/LoRa telemetry link, a physical steering mechanism for the lane-assist project, and an A121 radar board in Altium. I own substantial embedded, electronics, and CAD work within a larger team; the car’s autonomous-control system remains in development.</p>
+      <div class="case-tags"><span>WIRELESS TELEMETRY</span><span>STEERING MECHANISM</span><span>RADAR PCB</span><span>LANE ASSIST / AUTONOMY</span></div>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Telemetry electronics and firmware; lane-assist CAD/electronics; radar PCB design</dd></div><div><dt>Team</dt><dd>Duke Electric Vehicles · Electrical subteam</dd></div><div><dt>Dates</dt><dd>Sep 2025–present</dd></div><div><dt>Status</dt><dd>Telemetry link tested to 0.5 mile; steering motion visible but range-limited by the available servo; radar PCB in design review</dd></div></dl>
+    </section>
+    <div class="case-content section-wrap">
+      <section class="case-section" aria-labelledby="architecture-title">
+        <div class="case-section-heading"><p class="eyebrow">01 / SYSTEM OVERVIEW</p><div><h2 id="architecture-title">Two endpoints, one feedback loop.</h2><p>The car-side enclosure sends telemetry to a receiver that plugs into a laptop. The laptop interface presents the data and provides a path to transmit the safety acceleration-kill command back toward the car.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-car-housing.jpg" alt="Pink printed car-side telemetry housing with its antenna" loading="lazy" decoding="async"></div><figcaption><span class="mono">CAR SIDE / ENCLOSURE</span><span>The pink housing mounts on the vehicle.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-dashboard.png" alt="Custom telemetry user interface showing vehicle status panels and sensor data" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER INTERFACE / DASHBOARD</span><span>Custom laptop interface for viewing transmitted vehicle data.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-user-end-case.jpg" alt="Closed laptop-connected telemetry receiver enclosure with antenna" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER END / ENCLOSURE</span><span>Receiver unit that connects to the laptop.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-user-end-open.jpg" alt="Open user-end telemetry receiver showing its internal electronics" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER END / INTERNALS</span><span>Electronics inside the receiver enclosure.</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="case-section" aria-labelledby="bench-title">
+        <div class="case-section-heading"><p class="eyebrow">02 / EARLY BENCH TEST</p><div><h2 id="bench-title">Testing the link before vehicle data.</h2><p>Early prototyping used a placeholder ESP32 transmitting measurements from an ultrasonic distance sensor. That sensor stream simulated vehicle data while the communication path and display were being exercised.</p></div></div>
+        <p class="project-resources"><a class="source-link" href="https://github.com/ReallyBigShoe/Duke-Electric-Vehicles-Telemetry" target="_blank" rel="noopener noreferrer" aria-label="View DEV telemetry code on GitHub (opens in a new tab)">View DEV telemetry code on GitHub <span aria-hidden="true">↗</span></a></p>
+        <div class="case-gallery two-up"><figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-bench-test.jpg" alt="Early open telemetry bench setup with placeholder ESP32 and ultrasonic distance sensor" loading="lazy" decoding="async"></div><figcaption><span class="mono">BENCH PROTOTYPE / ESP32 + ULTRASONIC SENSOR</span><span>Simulated data source used to test the telemetry path.</span></figcaption></figure></div>
+        <div class="case-review-grid"><div><span class="mono">MY CONTRIBUTION</span><p>I designed and assembled the telemetry electronics and wrote the ESP32/LoRa C++ firmware across the three nodes.</p></div><div><span class="mono">TEAM INTERFACES + RESULT</span><p>The wireless link reached about 0.5 mile in testing. Genesis Brown modeled the shell and ran aerodynamic simulations; Anya Krislav and Andrew Chen developed the live graphs and logged-data interface. The early bench sensor supplied simulated vehicle data while the communication and display path was tested.</p></div></div>
+      </section>
+      <section class="case-section" aria-labelledby="radar-title">
+        <div class="case-section-heading"><p class="eyebrow">03 / PROXIMITY-SENSING PCB</p><div><h2 id="radar-title">Put the sensing IC on its own face.</h2><p>I designed the schematic, selected components, placed the parts, and routed the Altium board around an A121 radar sensor and STM32C092 microcontroller. The layout groups supporting electronics on one side and the sensing IC on the other to reduce nearby circuitry around the sensing face. Mauricio Aguirre reviewed the schematic, added CAN-bus protection, and helped assess decoupling-capacitor placement.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/dev-proximity-sensor-side.png" target="_blank" rel="noreferrer"><img src="../assets/images/dev-proximity-sensor-side.png" alt="DEV proximity-sensing PCB sensor face with the A121 radar sensor IC, teammate and designer names, and DEV logo" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">SENSOR FACE / RADAR IC</span><span>The sensing chip occupies this face; the silkscreen carries the designers’ names and DEV mark. Open image to zoom.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><a href="../assets/images/dev-proximity-pcb-3d.png" target="_blank" rel="noreferrer"><img src="../assets/images/dev-proximity-pcb-3d.png" alt="Opposite face of the DEV proximity-sensing board populated with the supporting electronics and connectors" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">SUPPORT ELECTRONICS / OPPOSITE FACE</span><span>Microcontroller, power, and supporting components are grouped on the other side of the board. Open image to zoom.</span></figcaption></figure>
+        </div>
+        <div class="case-gallery two-up"><figure class="case-figure"><div class="case-image"><a href="../assets/images/dev-proximity-pcb-layout.png" target="_blank" rel="noreferrer"><img src="../assets/images/dev-proximity-pcb-layout.png" alt="Altium routing view of the Duke EV proximity-sensing radar PCB" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">ALTIUM / ROUTING VIEW</span><span>Current PCB layout. Open image to zoom.</span></figcaption></figure></div>
+        <p class="case-note">The PCB is in design review; fabrication, bench characterization, and on-vehicle validation remain ahead.</p>
+      </section>
+      <section class="case-section" aria-labelledby="steering-title">
+        <div class="case-section-heading"><p class="eyebrow">04 / PHYSICAL STEERING MECHANISM</p><div><h2 id="steering-title">Build and bench-check the steering hardware.</h2><p>For DEV’s lane-assist project, I modeled the steering assembly and prototyped its current electronics. Visible steering motion was achieved on the bench, with travel limited by the range of the servo available for testing. I modeled the assembly except for the worm gear, modeled by Esther Dai and Mauricio Aguirre.</p></div></div>
+        <div class="case-gallery two-up">
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/dev-steering-mechanism-side.jpg" alt="Orange 3D-printed steering mechanism with gear reduction, shaft, supports, and handwheel" loading="lazy" decoding="async"></div><figcaption><span class="mono">FABRICATED MECHANISM / SIDE VIEW</span><span>Printed gear, shaft, handwheel, and support structure.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/dev-steering-mechanism-bench.jpg" alt="Bench view of the orange steering mechanism with an Arduino-compatible controller and wiring" loading="lazy" decoding="async"></div><figcaption><span class="mono">BENCH INTEGRATION</span><span>Prototype mechanism alongside its controller and wiring.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/dev-steering-mechanism-front.jpg" alt="Front view of the orange 3D-printed steering assembly" loading="lazy" decoding="async"></div><figcaption><span class="mono">STEERING ASSEMBLY / FRONT</span><span>Front view of the printed steering hardware.</span></figcaption></figure>
+        </div>
+        <div class="case-review-grid"><div><span class="mono">MY CONTRIBUTION</span><p>I modeled the lane-assist hardware except for the worm gear and prototyped the current electronics. A teammate and I are specifying the camera input; the team selected a Raspberry Pi for processing.</p></div><div><span class="mono">TEAM + NEXT STEP</span><p>Anna Zhang is developing the servo power-supply PCB. A replacement servo is expected to extend the steering range; on-vehicle steering response and lane-assist behavior have not yet been demonstrated.</p></div></div>
+      </section>
+      <section class="case-section" aria-labelledby="autonomy-title">
+        <div class="case-section-heading"><p class="eyebrow">05 / LANE ASSIST + AUTONOMOUS VEHICLE</p><div><h2 id="autonomy-title">Connecting steering, sensing, and processing.</h2><p>The lane-assist system is still being integrated. The current architecture pairs the visible bench-tested steering mechanism with a camera input under selection and Raspberry Pi processing. The A121 radar board is a separate DEV proximity-sensing effort; it remains in design review.</p></div></div>
+        <div class="case-review-grid"><div><span class="mono">CURRENT EVIDENCE</span><p>Steering actuation produces visible motion on the bench. Its range is currently limited by the available servo.</p></div><div><span class="mono">NEXT INTEGRATION</span><p>Complete camera selection, install the replacement servo and servo-supply board, and evaluate steering response in the vehicle. No autonomous lane-following result is claimed yet.</p></div></div>
+      </section>
+    </div>
+  </main>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>
