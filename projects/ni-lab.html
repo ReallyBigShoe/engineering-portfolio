@@ -25,12 +25,13 @@
     <section class="case-hero section-wrap">
       <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
       <p class="eyebrow">RESEARCH / NI LAB / DUKE UNIVERSITY</p>
-      <h1>Instruments for probing programmable materials.</h1>
+      <h1>Programmable test instruments and magnetic fixtures.</h1>
       <p class="case-dek">At Duke’s Ni Lab, I design and build tools for studying liquid-metal composites (LMCs) and soft-robot sensing. My work spans programmable mechanical tests, a fabricated adjustable-height soft-robot test fixture, and a working magnetic-field mapping platform.</p>
       <div class="case-tags"><span>INSTRUMENT DESIGN</span><span>MECHANICAL FABRICATION</span><span>EXPERIMENTAL SYSTEMS</span></div>
       <dl class="case-facts"><div><dt>My role</dt><dd>Designed, fabricated, wired, and programmed the needle and torsion instruments; designed and built both magnetic test platforms</dd></div><div><dt>Team</dt><dd>Ni Lab · Duke University</dd></div><div><dt>Dates</dt><dd>Sep 2026–present</dd></div><div><dt>Status</dt><dd>Needle and torsion instruments operating; magnetic-response fixture and field-mapping platform fabricated and working; force measurement under refinement</dd></div></dl>
       <nav class="case-toc" aria-label="On this page">
         <p class="eyebrow">ON THIS PAGE</p>
+        <a class="summary-jump" href="#engineering-summary-title">Start with the engineering summary <span aria-hidden="true">↓</span></a>
         <ol>
           <li><a href="#actuator-title"><span aria-hidden="true">01</span>Needle actuator</a></li>
           <li><a href="#torsion-title"><span aria-hidden="true">02</span>Torsion machine</a></li>
@@ -42,6 +43,15 @@
       </nav>
     </section>
     <div class="case-content section-wrap">
+      <section class="engineering-summary" aria-labelledby="engineering-summary-title">
+        <h2 id="engineering-summary-title">Engineering summary</h2>
+        <dl>
+          <div><dt>Requirement</dt><dd>Apply adjustable mechanical stimuli to small material samples and control sample position in magnetic experiments.</dd></div>
+          <div><dt>Design decisions</dt><dd>A directly driven speaker/needle mechanism, a 4:1 torsion gear reduction, and a single-sided stage rail that preserves the camera view.</dd></div>
+          <div><dt>Current evidence</dt><dd>Needle and torsion instruments operate; both magnetic platforms are fabricated and working. Needle travel was visually estimated at about 0.4–0.5 mm, not calibrated.</dd></div>
+          <div><dt>Next validation</dt><dd>Calibrate needle displacement, refine force readout, quantify stage backlash/repeatability, and map field strength at the sample.</dd></div>
+        </dl>
+      </section>
       <section class="case-section" aria-labelledby="actuator-title">
         <div class="case-section-heading"><p class="eyebrow">01 / NEEDLE ACTUATOR</p><div><h2 id="actuator-title">Make the mechanical stimulus adjustable.</h2><p>Some LMC samples remain liquid below their freezing temperature until nucleation is triggered. This instrument lets the lab apply a repeatable vertical needle disturbance while varying frequency and amplitude. I built the mechanism and integrated an ESP32-based control interface with a speaker actuator, display, and user controls.</p></div></div>
         <p class="project-resources"><a class="cad-link" href="https://cad.onshape.com/documents/db2e0505a74b4150d30fb831/w/9158d8cc4774d4ccb530a550/e/1f45d9d46bb27528f181d85b" target="_blank" rel="noopener noreferrer" aria-label="View needle actuator CAD in Onshape (opens in a new tab)">View needle actuator CAD in Onshape <span aria-hidden="true">↗</span></a>

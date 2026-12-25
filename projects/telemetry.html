@@ -22,12 +22,21 @@
     <section class="case-hero section-wrap">
       <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
       <p class="eyebrow">VEHICLE ELECTRONICS / DUKE ELECTRIC VEHICLES</p>
-      <h1>Vehicle data, sensing, and a path toward autonomy.</h1>
+      <h1>Vehicle telemetry, radar electronics, and steering hardware.</h1>
       <p class="case-dek">My Duke Electric Vehicles work spans a tested ESP32/LoRa telemetry link, a physical steering mechanism for the lane-assist project, and an A121 radar board in Altium. I own substantial embedded, electronics, and CAD work within a larger team; the car’s autonomous-control system remains in development.</p>
       <div class="case-tags"><span>WIRELESS TELEMETRY</span><span>STEERING MECHANISM</span><span>RADAR PCB</span><span>LANE ASSIST / AUTONOMY</span></div>
       <dl class="case-facts"><div><dt>My role</dt><dd>Telemetry electronics and firmware; lane-assist CAD/electronics; radar PCB design</dd></div><div><dt>Team</dt><dd>Duke Electric Vehicles · Electrical subteam</dd></div><div><dt>Dates</dt><dd>Sep 2025–present</dd></div><div><dt>Status</dt><dd>Telemetry link tested to 0.5 mile; steering motion visible but range-limited by the available servo; radar PCB in design review</dd></div></dl>
     </section>
     <div class="case-content section-wrap">
+      <section class="engineering-summary" aria-labelledby="engineering-summary-title">
+        <h2 id="engineering-summary-title">Engineering summary</h2>
+        <dl>
+          <div><dt>Requirement</dt><dd>Transmit vehicle data to a laptop and develop the steering and proximity-sensing hardware needed for future lane assist.</dd></div>
+          <div><dt>My contribution</dt><dd>Telemetry electronics and three-node ESP32/LoRa firmware; radar schematic, component selection, and PCB layout; steering CAD except the teammate-designed worm gear.</dd></div>
+          <div><dt>Current evidence</dt><dd>Wireless range tested to about 0.5 mile. Steering motion demonstrated on the bench; travel is limited by the available servo. Radar PCB remains in design review.</dd></div>
+          <div><dt>Next validation</dt><dd>Bring up and characterize the radar board, extend steering travel with the replacement servo, and evaluate response on the vehicle.</dd></div>
+        </dl>
+      </section>
       <section class="case-section" aria-labelledby="architecture-title">
         <div class="case-section-heading"><p class="eyebrow">01 / SYSTEM OVERVIEW</p><div><h2 id="architecture-title">Two endpoints, one feedback loop.</h2><p>The car-side enclosure sends telemetry to a receiver that plugs into a laptop. The laptop interface presents the data and provides a path to transmit the safety acceleration-kill command back toward the car.</p></div></div>
         <div class="case-gallery two-up">
