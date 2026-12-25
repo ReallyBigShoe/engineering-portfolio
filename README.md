@@ -31,9 +31,9 @@ The Ni Lab, AERO Liquid Propulsion, Duke EV electronics and early-stage autonomy
 
 Static hosting can serve video files directly; no backend is needed. For a short local clip, put a compressed MP4 in `assets/videos/` and embed it with the HTML `<video controls playsinline preload="metadata">` element. Add a poster image and captions when useful. Large clips can make the repository and page slower, so an unlisted YouTube or Vimeo embed is another option when you are comfortable using an external host.
 
-## Deploy later
+## Live website
 
-This static site can be hosted on GitHub Pages, Netlify, or Cloudflare Pages. With GitHub Pages, push the files to a repository and enable Pages from the repository's Settings. No compilation step is needed.
+The portfolio is published at https://reallybigshoe.github.io/engineering-portfolio/ using GitHub Pages from the `main` branch root. No compilation step is needed.
 
 
 ## Portfolio improvements
@@ -54,3 +54,7 @@ This static site can be hosted on GitHub Pages, Netlify, or Cloudflare Pages. Wi
 - [development code](https://github.com/ReallyBigShoe/maglev-controller)
 - [DEV telemetry code](https://github.com/ReallyBigShoe/Duke-Electric-Vehicles-Telemetry)
 - [robot simulation code](https://github.com/ReallyBigShoe/General-Robotics-Lab-Getting-started-project-)
+
+## Engineering application pass
+
+Specific project titles and the Ni Lab / DEV engineering summaries emphasize requirements, personal contributions, design decisions, demonstrated results, and remaining validation. Maglev is consistently identified as prototype hardware and a planned full feedback loop. New measurements or manufacturing drawings have not been invented.

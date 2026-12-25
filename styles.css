@@ -205,3 +205,15 @@
 
 .project-resources{display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px}
 .code-snapshot-note{font-size:14px;line-height:1.7;color:var(--muted);max-width:760px;margin:-8px 0 24px}
+
+/* Engineering application overview: concise decisions and evidence. */
+.hero h1{font-size:clamp(40px,5vw,66px);line-height:1.06;letter-spacing:-.055em}
+.hero-intro{max-width:470px}
+.engineering-summary{border:1px solid var(--line);background:#eeece5;margin-bottom:40px;padding:24px}
+.engineering-summary h2{font-size:26px;letter-spacing:-.04em;margin-bottom:22px}
+.engineering-summary dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 30px;margin:0}
+.engineering-summary dl>div{min-width:0}
+.engineering-summary dt{font:11px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.engineering-summary dd{font-size:16px;line-height:1.75;margin:0}
+.summary-jump{display:inline-block;font-size:14px;line-height:1.6;text-decoration:underline;text-underline-offset:4px;margin-bottom:16px}
+@media(max-width:760px){.engineering-summary dl{grid-template-columns:1fr}.engineering-summary{padding:20px}}
