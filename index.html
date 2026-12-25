@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <meta name="description" content="David John — mechanical engineering and physics student building experimental instruments, electromechanical systems, and autonomous machines.">
+  <title>David John — Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="David John, home"><span class="wordmark-mark">DJ</span><span>DAVID JOHN <small>/ ENGINEERING</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a>
+      <a class="nav-contact" href="mailto:david.john@duke.edu">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> DUKE UNIVERSITY · MECHANICAL ENGINEERING + PHYSICS</p>
+        <h1>Making ideas<br>work <em>in the real world.</em></h1>
+        <p class="hero-intro">I’m David, a mechanical engineering and physics student at Duke, graduating May 2029. I like working where mechanisms, electronics, and experiments meet.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#work">Explore selected work <span>↓</span></a><a class="text-link" href="assets/David_John_Resume_Nov2026.pdf" target="_blank" rel="noreferrer">Résumé PDF <span>↗</span></a><a class="text-link" href="mailto:david.john@duke.edu">Let’s talk <span>↗</span></a></div>
+      </div>
+      <div class="hero-visual hero-photo" aria-label="Programmable needle actuator built for Ni Lab research">
+        <span class="visual-label label-top">FIELD INSTRUMENT / NI LAB</span>
+        <img class="hero-project-image" src="assets/images/ni-linear-actuator.jpg" alt="Orange programmable needle actuator with metal speaker mechanism and control display">
+        <div class="visual-caption"><span>PROGRAMMABLE NEEDLE ACTUATOR</span><span>RESEARCH / 01</span></div>
+      </div>
+      <div class="hero-index mono">01 — 06 <span></span> PORTFOLIO / 2026</div>
+    </section>
+
+    <section class="work-section section-wrap" id="work">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK / 01—06</p><h2>Built, tested,<br><em>learned from.</em></h2></div><p class="section-note">A few projects across research instrumentation, propulsion, sensing, and control. Each one started with a physical problem to solve.</p></div>
+      <ul class="work-results" aria-label="Selected project results">
+        <li><a href="projects/telemetry.html"><span class="result-value">0.5 mile</span><span class="result-title">Telemetry link tested</span><span class="result-detail">ESP32 / LoRa bench and range testing</span><span class="result-link">Explore vehicle electronics <span aria-hidden="true">↗</span></span></a></li>
+        <li><a href="projects/ni-lab.html"><span class="result-value">2 instruments</span><span class="result-title">Built and operating in Ni Lab</span><span class="result-detail">Needle actuation and torsion; calibration work continues</span><span class="result-link">Explore research instruments <span aria-hidden="true">↗</span></span></a></li>
+        <li><a href="projects/drone-hangar.html"><span class="result-value">~3–4 min</span><span class="result-title">Manual drone flight time</span><span class="result-detail">340 g all-up prototype; autonomous docking in development</span><span class="result-link">Explore drone hardware <span aria-hidden="true">↗</span></span></a></li>
+      </ul>
+      <div class="project-grid">
+        <a class="project-card project-featured" href="projects/ni-lab.html" aria-label="Read the Ni Lab instrument design case study">
+          <div class="project-art art-pair"><span class="art-tag mono">RESEARCH / INSTRUMENTATION</span><figure><img src="assets/images/ni-linear-actuator.jpg" alt="Orange programmable needle actuator with a metal speaker mechanism and control display" loading="lazy" decoding="async"><figcaption>NEEDLE ACTUATOR</figcaption></figure><figure><img src="assets/images/ni-torsion-front-display.jpg" alt="Orange torsion machine with its control display installed" loading="lazy" decoding="async"><figcaption>TORSION MACHINE</figcaption></figure><span class="art-number mono">01</span></div>
+          <div class="project-info"><div><p class="mono project-kicker">NI LAB · DUKE</p><h3>Tools for asking better questions.</h3><p>Two operating test instruments, a fabricated soft-robot response fixture, and a working magnetic-field mapping platform.</p></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="project-card" href="projects/aero-actuation.html" aria-label="Read the Duke AERO liquid propulsion electrical and mechanical case study">
+          <div class="project-art art-pair"><span class="art-tag mono">DUKE AERO / LIQUID PROPULSION</span><figure><img src="assets/images/aero-actuator-3d-angle.png" alt="Angled 3D render of the Duke AERO actuator board assembly" loading="lazy" decoding="async"><figcaption>ELECTRICAL / ACTUATION</figcaption></figure><figure><img src="assets/images/aero-qd-mechanism-cad.jpg" alt="CAD model of a liquid propulsion quick-disconnect mounting mechanism" loading="lazy" decoding="async"><figcaption>MECHANICAL / QUICK DISCONNECT</figcaption></figure><span class="art-number mono">02</span></div>
+          <div class="project-info"><div><p class="mono project-kicker">DUKE AERO · LIQUID PROPULSION</p><h3>Electrical and mechanical work for liquid propulsion.</h3><p>Actuation and engine-sensing electronics, quick-disconnect mechanism work, and deluge control-process documentation.</p></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="project-card" href="projects/wheel-legged-robot.html" aria-label="Read the wheel-legged robot CAD and simulation case study">
+          <div class="project-art art-pair"><span class="art-tag mono">ROBOTICS / CAD + SIMULATION</span><figure><img src="assets/images/wheel-legged-fusion.png" alt="Wheel-legged robot model open in Fusion 360" loading="lazy" decoding="async"><figcaption>FUSION 360 / CAD</figcaption></figure><figure><img src="assets/images/wheel-legged-mujoco.png" alt="Wheel-legged robot loaded in the MuJoCo simulator" loading="lazy" decoding="async"><figcaption>MUJOCO / SIMULATION</figcaption></figure><span class="art-number mono">03</span></div>
+          <div class="project-info"><div><p class="mono project-kicker">DUKE GENERAL ROBOTICS LAB / ONBOARDING</p><h3>A wheel-legged robot, from CAD to simulation.</h3><p>Designing the robot in Fusion 360 and exploring its locomotion in MuJoCo.</p></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="project-card" href="projects/drone-hangar.html" aria-label="Read the autonomous drone chassis and hangar case study">
+          <div class="project-art art-pair"><span class="art-tag mono">DRONE / AIRFRAME + ELECTRONICS</span><figure><img src="assets/images/drone-airframe-fit.jpg" alt="Orange ducted quadcopter chassis with motors installed" loading="lazy" decoding="async"><figcaption>DUCTED QUADCOPTER</figcaption></figure><figure><img src="assets/images/drone-electronics-bench.jpg" alt="Drone chassis and flight hardware on a workbench" loading="lazy" decoding="async"><figcaption>BENCH INTEGRATION</figcaption></figure><span class="art-number mono">04</span></div>
+          <div class="project-info"><div><p class="mono project-kicker">INDEPENDENT PROJECT · DRONE HARDWARE</p><h3>A ducted quadcopter and a home base.</h3><p>340 g all-up; flown manually for about 3–4 minutes per flight on an 850 mAh 3S battery. Betaflight tuning improved yaw tracking. ESP32 integration and the separate docking hangar are still in development.</p></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="project-card" href="projects/telemetry.html" aria-label="Read the Duke Electric Vehicles telemetry and proximity sensing case study">
+          <div class="project-art art-pair"><span class="art-tag mono">DEV / STEERING + VEHICLE ELECTRONICS</span><figure><img src="assets/images/dev-steering-mechanism-side.jpg" alt="Orange 3D-printed steering mechanism with a gear, shaft, supports, and handwheel" loading="lazy" decoding="async"><figcaption>STEERING MECHANISM</figcaption></figure><figure><img src="assets/images/dev-proximity-sensor-side.png" alt="DEV proximity-sensing PCB face showing the radar sensor chip, designer names, and DEV logo" loading="lazy" decoding="async"><figcaption>RADAR SENSOR BOARD</figcaption></figure><span class="art-number mono">05</span></div>
+          <div class="project-info"><div><p class="mono project-kicker">DUKE ELECTRIC VEHICLES · ELECTRICAL</p><h3>Vehicle electronics and steering for autonomy.</h3><p>ESP32/LoRa telemetry tested to 0.5 mile, a physical steering prototype, and ongoing lane-assist sensing work.</p></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="project-card" href="projects/maglev.html" aria-label="Read about the magnetic levitation control project">
+          <div class="project-art art-pair"><span class="art-tag mono">MAGLEV / MECHANICAL + CONTROL</span><figure><img src="assets/images/maglev-housing-print.jpg" alt="Physical 3D-printed maglev housing for four coils and three Hall sensors" loading="lazy" decoding="async"><figcaption>4 COILS / 3 HALL SENSORS</figcaption></figure><figure><img src="assets/images/maglev-driver-heatsinks.jpg" alt="Maglev driver board prototype with MOSFET heat sinks" loading="lazy" decoding="async"><figcaption>H-BRIDGE / DRIVER</figcaption></figure><span class="art-number mono">06</span></div>
+          <div class="project-info"><div><p class="mono project-kicker">PERSONAL PROJECT · IN DEVELOPMENT</p><h3>Building a magnetic levitation control system.</h3><p>A four-coil printed housing, three Hall sensors, and PID feedback control paired with an iterated bidirectional coil driver.</p></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+      <div class="study-heading"><div><p class="eyebrow">DESIGN STUDIES / SIDE PROJECTS</p><h3>Explorations &amp; class work.</h3></div><p>Smaller CAD projects that let me play with mechanisms, assemblies, and form.</p></div>
+      <div class="study-grid">
+        <a class="study-card study-card-link" href="projects/potato-head.html" aria-label="Read the Mr. Potato Head fidget toy mechanism design case study"><div class="study-image"><img src="assets/images/potatohead-fidget-cad.png" alt="Exploded CAD view of a blue character-shaped fidget toy with an internal mechanism" loading="lazy" decoding="async"><span class="art-tag mono">PRODUCT DESIGN / MECHANISMS</span></div><div class="study-caption"><strong>Mr. Potato Head fidget toy</strong><span>Injection-molding-aware design with captive, movable features and tactile mechanisms.</span></div></a>
+        <a class="study-card study-card-link" href="https://cad.onshape.com/documents/04de6a3083fc431a1679dd5e/w/5c9eca0ffe9ba4e1a067c6b1/e/4659bdee53e3d2e3c297317a" target="_blank" rel="noopener noreferrer" aria-label="View Spinosaurus CAD in Onshape (opens in a new tab)"><div class="study-image"><img src="assets/images/spinosaurus-cad.png" alt="Onshape CAD assembly of an articulated spinosaurus skeleton with colored legs" loading="lazy" decoding="async"><span class="art-tag mono">CLASS PROJECT / CAD ASSEMBLY</span></div><div class="study-caption"><strong>Spinosaurus model</strong><span>An articulated dinosaur assembly created for a class project.</span><span class="study-resource">Explore CAD in Onshape <span aria-hidden="true">↗</span></span></div></a>
+      </div>
+      <p class="work-footnote mono">MORE IN PROGRESS: DYE-SENSITIZED SOLAR CELL RESEARCH · BOTSWANA</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-inner">
+        <p class="eyebrow">A LITTLE CONTEXT / 02</p><div class="about-copy"><h2>Curious about the<br>whole <em>machine.</em></h2><p>I’m studying Mechanical Engineering and Physics at Duke. I’m happiest moving between a CAD model, a circuit, and the bench—especially when the first version teaches me what the next one needs to be.</p><p>My work spans research instrumentation, liquid propulsion, vehicle electronics, robotics, and experimental energy systems. I care about making things that work, understanding why they don’t, and documenting the difference.</p><a class="text-link" href="mailto:david.john@duke.edu">Have a project in mind? <span>↗</span></a></div>
+        <figure class="about-photo"><img src="assets/images/david-headshot.jpg" alt="David John, Duke Mechanical Engineering and Physics student"><figcaption class="mono">DAVID JOHN / DUKE UNIVERSITY</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="experience-section section-wrap" id="experience">
+      <div class="section-heading compact"><div><p class="eyebrow">WHERE I WORK / 03</p><h2>Teams &amp; <em>research.</em></h2></div><p class="section-note">A few places where I’ve had the chance to contribute, learn, and take ownership.</p></div>
+      <div class="experience-list">
+        <div class="experience-row"><span class="mono exp-date">SEP 2026–PRESENT</span><div><h3><a class="ni-lab-link" href="https://ni.pratt.duke.edu/" target="_blank" rel="noreferrer">Ni Lab · Duke University ↗</a></h3><p>Research instrument design and fabrication</p></div><span class="exp-mark" aria-hidden="true">↗</span></div>
+        <div class="experience-row"><span class="mono exp-date">FEB 2026–PRESENT</span><div><h3><a class="ni-lab-link" href="projects/aero-actuation.html">Duke AERO · Liquid Propulsion ↗</a></h3><p>Electrical and mechanical teams: actuation and sensing electronics, fluid and electrical quick disconnects, and deluge process documentation</p></div></div>
+        <div class="experience-row"><span class="mono exp-date">SEP 2025–PRESENT</span><div><h3><a class="ni-lab-link" href="projects/telemetry.html">Duke Electric Vehicles ↗</a></h3><p>Telemetry, electrical systems, autonomous vehicle exploration</p></div></div>
+        <div class="experience-row"><span class="mono exp-date">LEADERSHIP</span><div><h3>NSBP RTP · Secular Students Association</h3><p>Treasurer · Executive team</p></div></div>
+      </div>
+    </section>
+
+    <section class="community-section section-wrap" aria-labelledby="community-title">
+      <div class="section-heading compact"><div><p class="eyebrow">COMMUNITY / 04</p><h2 id="community-title">Good work is<br><em>collaborative.</em></h2></div><p class="section-note">Outside the lab and project teams, I help build communities around physics and thoughtful conversation.</p></div>
+      <div class="community-grid">
+        <figure class="community-card"><div class="community-image"><img src="assets/images/nsbp-conference-duke.jpg" alt="David stands in the middle of the Duke group at a National Society of Black Physicists conference"><span class="art-tag mono">NSBP / CONFERENCE</span></div><figcaption><strong>National Society of Black Physicists</strong><span>With Duke peers at the NSBP conference; I serve as treasurer of the RTP-area chapter.</span></figcaption></figure>
+        <figure class="community-card"><div class="community-image"><img src="assets/images/ssa-executive-meeting.jpg" alt="Secular Students Association members meet around a table with laptops and a prototype"><span class="art-tag mono">DUKE SSA / EXECUTIVE TEAM</span></div><figcaption><strong>Secular Students Association</strong><span>An executive meeting in good company, with a prototype making a guest appearance.</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact"><p class="eyebrow">NEXT ITERATION / 05</p><h2>Let’s make<br>something <em>matter.</em></h2><div class="contact-bottom"><p>Open to engineering internships, research opportunities, and conversations about building useful things.</p><div class="contact-links"><a class="button button-light" href="mailto:david.john@duke.edu">Email me <span>↗</span></a><a class="contact-alt" href="mailto:davidkjohn420@gmail.com">davidkjohn420@gmail.com</a></div></div></section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="wordmark" href="#top"><span class="wordmark-mark">DJ</span><span>DAVID JOHN <small>/ ENGINEERING</small></span></a><div class="footer-links"><a href="https://linkedin.com/in/david-john-a7b4a52a3" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/ReallyBigShoe" target="_blank" rel="noreferrer">GitHub ↗</a></div><p class="mono footer-note">DESIGNED & BUILT BY DAVID · <span id="year">2026</span></p></footer>
+</body>
+</html>
