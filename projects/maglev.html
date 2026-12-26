@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v=resume-versions-20261226">
   <meta name="description" content="David John's magnetic levitation development project: a fabricated four-coil housing, three Hall-sensor mounts, and iterative H-bridge driver prototypes.">
   <title>Maglev Housing &amp; Coil-Driver Prototypes — David John</title>
 </head>
@@ -33,8 +33,8 @@
         <dl>
           <div><dt>Goal</dt><dd>Use Hall-sensor feedback to command current through four coils for closed-loop magnetic levitation.</dd></div>
           <div><dt>Design decisions</dt><dd>Heat sinks after the MOSFETs ran hot, diode protection after a damaging bench incident, a full H-bridge for bidirectional current, and about 1,000 turns concentrated into a shorter winding.</dd></div>
-          <div><dt>Current evidence</dt><dd>Printed housing and four driver iterations. IR2110 low-side switching was visible on the oscilloscope; the high-side output did not rise above the switch node.</dd></div>
-          <div><dt>Next validation</dt><dd>Check the high-side bootstrap supply and 3.3 V input threshold, then implement the Hall-feedback loop and test levitation.</dd></div>
+          <div><dt>Current evidence</dt><dd>Printed housing and four driver iterations. An oscilloscope check of the IR2110 showed the expected outputs at both the HO and LO pins.</dd></div>
+          <div><dt>Next validation</dt><dd>Confirm 3.3 V input compatibility, continue characterizing driver performance under coil load, then implement the Hall-feedback loop and test levitation.</dd></div>
         </dl>
       </section>
       <section class="case-section" aria-labelledby="goal-title">
@@ -64,12 +64,12 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="bench-title">
-        <div class="case-section-heading"><p class="eyebrow">04 / BENCH CHARACTERIZATION</p><div><h2 id="bench-title">Characterizing the IR2110.</h2><p>I used the oscilloscope to check low-side switching, the high-side output, and whether 3.3 V Teensy logic could trigger the IR2110. The high-side output did not rise above the switch node in this setup, so its bootstrap conditions and the usable 3.3 V input threshold remain the next checks.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">04 / BENCH CHARACTERIZATION</p><div><h2 id="bench-title">Characterizing the IR2110.</h2><p>I used the oscilloscope to check the IR2110’s operation and output logic against its datasheet. Both the high-side (HO) and low-side (LO) pins showed the expected outputs. This was a check of the driver IC’s outputs, not of loaded coil-drive performance.</p></div></div>
         <div class="case-gallery two-up">
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-ir2110-breadboard.jpg" alt="Breadboard prototype used to characterize the IR2110 half-bridge driver IC" loading="lazy" decoding="async"></div><figcaption><span class="mono">IR2110 / BREADBOARD</span><span>Bench setup for characterizing the half-bridge driver IC.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/maglev-ir2110-oscilloscope.jpg" alt="Oscilloscope screen showing a captured waveform during IR2110 driver characterization" loading="lazy" decoding="async"></div><figcaption><span class="mono">IR2110 / OSCILLOSCOPE</span><span>Scope capture from the characterization work.</span></figcaption></figure>
         </div>
-        <div class="case-review-grid"><div><span class="mono">OBSERVATION</span><p>Low-side switching was visible. The high-side output did not rise above the switch node in the tested setup.</p></div><div><span class="mono">WHAT IT NARROWED DOWN</span><p>Next checks are the floating high-side supply and bootstrap, followed by confirming 3.3 V input compatibility. Full-system levitation testing remains ahead.</p></div></div>
+        <div class="case-review-grid"><div><span class="mono">OBSERVATION</span><p>The oscilloscope showed the expected outputs at both the HO and LO pins, consistent with the datasheet logic.</p></div><div><span class="mono">WHAT REMAINS</span><p>Next steps are checking 3.3 V input compatibility and continuing to characterize driver performance under coil load. Hall-feedback control and full-system levitation testing remain ahead.</p></div></div>
       </section>
       <section class="case-section" aria-labelledby="coil-title">
         <div class="case-section-heading"><p class="eyebrow">05 / COIL DESIGN</p><div><h2 id="coil-title">Concentrating the winding to shape the field.</h2><p>My first coil winding ran along the full length of the iron core. I changed the design to concentrate approximately 1,000 turns into a narrower section, aiming for a higher magnetic-field-strength gradient. The concentrated-winding photo shows the coil partway through winding, not in its final state.</p></div></div>
@@ -80,7 +80,7 @@
       </section>
     </div>
   </main>
-  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="../assets/David_John_Resume_Dec2026.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><span class="resume-links"><a href="../assets/David_John_Resume_Mechanical_Design_Dec2026.pdf" target="_blank" rel="noreferrer">Mechanical résumé ↗</a><a href="../assets/David_John_Resume_Electronic_Design_Dec2026.pdf" target="_blank" rel="noreferrer">Electronics résumé ↗</a></span><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
   <script src="../script.js" defer></script>
 </body>
 </html>

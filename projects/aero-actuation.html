@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v=resume-versions-20261226">
   <meta name="description" content="Electrical and mechanical contributions to Duke AERO Liquid Propulsion, including actuation electronics, engine sensing, and quick-disconnect mechanisms.">
   <title>Liquid Propulsion Systems — David John</title>
 </head>
@@ -25,7 +25,7 @@
       <h1>Propulsion electronics and quick-disconnect mechanisms.</h1>
       <p class="case-dek">I contribute to both the electrical and mechanical teams: PCB placement and routing for a shared actuation board, selected work on an engine-sampling board, and the interfaces for prelaunch quick disconnects. Teammates’ work is credited in each section.</p>
       <div class="case-tags"><span>SCHEMATIC DESIGN</span><span>PCB LAYOUT</span><span>ENGINE SENSING</span><span>QUICK DISCONNECTS</span><span>MECHANISM TESTING</span></div>
-      <dl class="case-facts"><div><dt>My role</dt><dd>Electrical and mechanical team contributor</dd></div><div><dt>Team</dt><dd>Duke AERO · Liquid Propulsion</dd></div><div><dt>Dates</dt><dd>Feb 2026–present</dd></div><div><dt>Status</dt><dd>Actuation board passed preliminary testing; Zephyr OS firmware in development; quick-disconnect release-force and cycle-life tests pending; deluge documentation complete for handoff</dd></div></dl>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Electrical and mechanical team contributor</dd></div><div><dt>Team</dt><dd>Duke AERO · Liquid Propulsion</dd></div><div><dt>Dates</dt><dd>Feb 2026–present</dd></div><div><dt>Status</dt><dd>Actuation board passed hardware bring-up; C/Zephyr firmware in development, with MCU firmware testing pending; quick-disconnect release-force and cycle-life tests pending; deluge documentation complete for handoff</dd></div></dl>
       <nav class="case-toc" aria-label="On this page">
         <p class="eyebrow">ON THIS PAGE</p>
         <a class="summary-jump" href="#engineering-summary-title">Start with the engineering summary <span aria-hidden="true">↓</span></a>
@@ -46,11 +46,11 @@
           <div><dt>Requirement</dt><dd>Drive fuel-mixing pumps and prelaunch line-disconnect mechanisms, and sample engine temperature, pressure, and load-cell signals.</dd></div>
           <div><dt>My contribution</dt><dd>Co-developed the actuation board through component selection, schematic capture, placement, connector models, and trace routing; selected sampling-board schematic sections, thermocouple specification, and PCB mount; electrical quick-disconnect connection, angle, and position.</dd></div>
           <div><dt>Design decision</dt><dd>Mount the XT60 panel connector so release force is carried by the structure rather than the wire leads; I compared a panel opening with a screw-fastened bracket.</dd></div>
-          <div><dt>Evidence + next validation</dt><dd>Routed layouts, schematics, and CAD are shown below. The actuation board passed preliminary testing. Firmware completion, full-system validation, release-force and cycle-life tests, sensor calibration, and engine-test validation remain ahead.</dd></div>
+          <div><dt>Evidence + next validation</dt><dd>Routed layouts, schematics, and CAD are shown below. The actuation board passed hardware bring-up. MCU firmware testing, full-system validation, release-force and cycle-life tests, sensor calibration, and engine-test validation remain ahead.</dd></div>
         </dl>
       </section>
       <section class="case-section" aria-labelledby="board-title">
-        <div class="case-section-heading"><p class="eyebrow">01 / ACTUATION BOARD</p><div><h2 id="board-title">Route a shared actuation design into a board.</h2><p>The Prometheus board supports fuel-mixing pumps and prelaunch line-disconnect mechanisms. I collaborated with Aiden Khanna on component specification—including the servos—and the schematic. Ben Wang handled the buck-converter section. I worked on PCB placement and trace routing, including connector models; Aiden entered most of the component models, and team lead Michael Danley reviewed and adjusted the layout. The board passed preliminary testing, and I’m developing its C firmware using Zephyr OS.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">01 / ACTUATION BOARD</p><div><h2 id="board-title">Route a shared actuation design into a board.</h2><p>The Prometheus board supports fuel-mixing pumps and prelaunch line-disconnect mechanisms. I collaborated with Aiden Khanna on component specification—including the servos—and the schematic. Ben Wang handled the buck-converter section. I worked on PCB placement and trace routing, including connector models; Aiden entered most of the component models, and team lead Michael Danley reviewed and adjusted the layout. The board passed hardware bring-up. I’m developing its C firmware using Zephyr OS; MCU firmware testing is pending.</p></div></div>
         <div class="case-gallery two-up">
           <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-pcb-top-routing.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-pcb-top-routing.png" alt="Updated top-layer routing view of the Duke AERO Prometheus actuator board PCB" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">UPDATED PCB / TOP-LAYER ROUTING</span><span>Latest routed layout for pump and line-disconnect actuation. Open image to zoom.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-pcb-bottom-routing.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-pcb-bottom-routing.png" alt="Updated bottom-layer routing view of the Duke AERO Prometheus actuator board PCB" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">UPDATED PCB / BOTTOM-LAYER ROUTING</span><span>Opposite routing layer of the updated board layout. Open image to zoom.</span></figcaption></figure>
@@ -61,7 +61,7 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="power-title">
-        <div class="case-section-heading"><p class="eyebrow">02 / POWER CONVERSION</p><div><h2 id="power-title">Integrate the power stages with actuation.</h2><p>The buck-converter section was developed by Ben Wang and integrated into the shared board design. My contribution centered on placement, connector modeling, and routing around the board’s power and actuation interfaces. The schematic and 3D views document the design state; the board has passed preliminary testing, and full validation is still pending.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">02 / POWER CONVERSION</p><div><h2 id="power-title">Integrate the power stages with actuation.</h2><p>The buck-converter section was developed by Ben Wang and integrated into the shared board design. My contribution centered on placement, connector modeling, and routing around the board’s power and actuation interfaces. The schematic and 3D views document the design state; the board has passed hardware bring-up, while firmware testing and full validation are still pending.</p></div></div>
         <div class="case-gallery two-up"><figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-actuator-power-schematic.png" target="_blank" rel="noreferrer"><img src="../assets/images/aero-actuator-power-schematic.png" alt="Buck converter schematic detail with switching regulator, inductance, feedback resistors, and input and output capacitors" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">SCHEMATIC DETAIL / SWITCHING REGULATOR</span><span>Power-conversion circuitry shown at a larger scale. Open image to zoom.</span></figcaption></figure></div>
       </section>
       <section class="case-section" aria-labelledby="board-views-title">
@@ -92,7 +92,7 @@
       </section>
     </div>
   </main>
-  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="../assets/David_John_Resume_Dec2026.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><span class="resume-links"><a href="../assets/David_John_Resume_Mechanical_Design_Dec2026.pdf" target="_blank" rel="noreferrer">Mechanical résumé ↗</a><a href="../assets/David_John_Resume_Electronic_Design_Dec2026.pdf" target="_blank" rel="noreferrer">Electronics résumé ↗</a></span><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
   <script src="../script.js" defer></script>
 </body>
 </html>
