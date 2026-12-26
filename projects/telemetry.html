@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
-  <meta name="description" content="David John’s Duke Electric Vehicles work: ESP32/LoRa telemetry tested to about 0.5 mile, an A121 radar PCB in design review, and a bench-tested steering prototype.">
+  <meta name="description" content="David John’s Duke Electric Vehicles work: ESP32/LoRa telemetry tested to about 0.5 mile, an A121 radar PCB design ready for fabrication, and a bench-tested steering prototype.">
   <title>Vehicle Telemetry, Radar PCB &amp; Steering — David John</title>
 </head>
 <body>
@@ -23,22 +23,22 @@
       <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
       <p class="eyebrow">VEHICLE ELECTRONICS / DUKE ELECTRIC VEHICLES</p>
       <h1>Vehicle telemetry, radar electronics, and steering hardware.</h1>
-      <p class="case-dek">Within the Duke Electric Vehicles team, I built the electronics and firmware for a tested ESP32/LoRa telemetry link, designed an A121 radar board in Altium, and modeled most of a steering mechanism for the lane-assist project. The car’s autonomous-control system remains in development.</p>
+      <p class="case-dek">As Lane-Assist Project Lead on the Duke Electric Vehicles Peripherals Subteam, I lead steering, sensing, and computing integration. I also built the electronics and firmware for a tested ESP32/LoRa telemetry link, designed an A121 radar board in Altium, and modeled most of the lane-assist steering mechanism. The car’s autonomous-control system remains in development.</p>
       <div class="case-tags"><span>WIRELESS TELEMETRY</span><span>STEERING MECHANISM</span><span>RADAR PCB</span><span>LANE ASSIST / AUTONOMY</span></div>
-      <dl class="case-facts"><div><dt>My role</dt><dd>Telemetry electronics and firmware; lane-assist CAD/electronics; radar PCB design</dd></div><div><dt>Team</dt><dd>Duke Electric Vehicles · Electrical subteam</dd></div><div><dt>Dates</dt><dd>Sep 2025–present</dd></div><div><dt>Status</dt><dd>Telemetry link tested to about 0.5 mile; steering motion visible but range-limited by the available servo; radar PCB in design review</dd></div></dl>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Lane-Assist Project Lead; steering CAD/electronics; radar PCB design; telemetry electronics and firmware</dd></div><div><dt>Team</dt><dd>Duke Electric Vehicles · Peripherals Subteam</dd></div><div><dt>Dates</dt><dd>Sep 2025–present</dd></div><div><dt>Status</dt><dd>Telemetry link tested to about 0.5 mile; steering motion visible but range-limited by the available servo; radar PCB design ready for fabrication</dd></div></dl>
     </section>
     <div class="case-content section-wrap">
       <section class="engineering-summary" aria-labelledby="engineering-summary-title">
         <h2 id="engineering-summary-title">Engineering summary</h2>
         <dl>
           <div><dt>Requirement</dt><dd>Transmit vehicle data to a laptop and develop the steering and proximity-sensing hardware needed for future lane assist.</dd></div>
-          <div><dt>My contribution</dt><dd>Telemetry electronics and three-node ESP32/LoRa firmware; radar schematic, component selection, and PCB layout; steering CAD except the teammate-designed worm gear.</dd></div>
-          <div><dt>Current evidence</dt><dd>Wireless range tested to about 0.5 mile. Steering motion demonstrated on the bench; travel is limited by the available servo. Radar PCB remains in design review.</dd></div>
-          <div><dt>Next validation</dt><dd>Bring up and characterize the radar board, extend steering travel with the replacement servo, and evaluate response on the vehicle.</dd></div>
+          <div><dt>My contribution</dt><dd>Lane-assist integration lead; electronics and firmware for three-node ESP32/LoRa telemetry with CAN integration; radar schematic, component selection, and PCB layout; steering CAD except the teammate-designed worm gear.</dd></div>
+          <div><dt>Current evidence</dt><dd>Wireless range tested to about 0.5 mile. Steering motion demonstrated on the bench; travel is limited by the available servo. Radar PCB schematic and layout are complete and ready for fabrication.</dd></div>
+          <div><dt>Next validation</dt><dd>Fabricate, bring up, and characterize the radar board, extend steering travel with the replacement servo, and evaluate response on the vehicle.</dd></div>
         </dl>
       </section>
       <section class="case-section" aria-labelledby="architecture-title">
-        <div class="case-section-heading"><p class="eyebrow">01 / SYSTEM OVERVIEW</p><div><h2 id="architecture-title">Send vehicle data to a laptop receiver.</h2><p>The car-side enclosure sends telemetry to a receiver that plugs into a laptop. The laptop interface presents the data and provides a path to transmit the safety acceleration-kill command back toward the car.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">01 / SYSTEM OVERVIEW</p><div><h2 id="architecture-title">Send vehicle data to a laptop receiver.</h2><p>At overview level, the car-side enclosure sends telemetry to a receiver that plugs into a laptop; the full system uses three ESP32/LoRa nodes with CAN integration. The laptop interface presents the data and provides a path to transmit the safety acceleration-kill command back toward the car.</p></div></div>
         <div class="case-gallery two-up">
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-car-housing.jpg" alt="Pink printed car-side telemetry housing with its antenna" loading="lazy" decoding="async"></div><figcaption><span class="mono">CAR SIDE / ENCLOSURE</span><span>The pink housing mounts on the vehicle.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-dashboard.png" alt="Custom telemetry user interface showing vehicle status panels and sensor data" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER INTERFACE / DASHBOARD</span><span>Laptop interface for viewing transmitted vehicle data. Live graphs and logged-data interface by teammates Anya Krislav and Andrew Chen.</span></figcaption></figure>
@@ -59,7 +59,7 @@
           <figure class="case-figure"><div class="case-image"><a href="../assets/images/dev-proximity-pcb-3d.png" target="_blank" rel="noreferrer"><img src="../assets/images/dev-proximity-pcb-3d.png" alt="Opposite face of the DEV proximity-sensing board populated with the supporting electronics and connectors" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">SUPPORT ELECTRONICS / OPPOSITE FACE</span><span>Microcontroller, power, and supporting components are grouped on the other side of the board. Open image to zoom.</span></figcaption></figure>
         </div>
         <div class="case-gallery two-up"><figure class="case-figure"><div class="case-image"><a href="../assets/images/dev-proximity-pcb-layout.png" target="_blank" rel="noreferrer"><img src="../assets/images/dev-proximity-pcb-layout.png" alt="Altium routing view of the Duke EV proximity-sensing radar PCB" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">ALTIUM / ROUTING VIEW</span><span>Current PCB layout. Open image to zoom.</span></figcaption></figure></div>
-        <p class="case-note">The PCB is in design review; fabrication, bench characterization, and on-vehicle validation remain ahead.</p>
+        <p class="case-note">The schematic and layout are complete, and the design is ready for fabrication; fabrication, bench characterization, and on-vehicle validation remain ahead.</p>
       </section>
       <section class="case-section" aria-labelledby="steering-title">
         <div class="case-section-heading"><p class="eyebrow">04 / PHYSICAL STEERING MECHANISM</p><div><h2 id="steering-title">Build and bench-check the steering hardware.</h2><p>For DEV’s lane-assist project, I modeled the steering assembly and prototyped its current electronics. Visible steering motion was achieved on the bench, with travel limited by the range of the servo available for testing. I modeled the assembly except for the worm gear, modeled by Esther Dai and Mauricio Aguirre.</p></div></div>
@@ -71,12 +71,12 @@
         <div class="case-review-grid"><div><span class="mono">MY CONTRIBUTION</span><p>I modeled the lane-assist hardware except for the worm gear and prototyped the current electronics. A teammate and I are specifying the camera input; the team selected a Raspberry Pi for processing.</p></div><div><span class="mono">TEAM + NEXT STEP</span><p>Anna Zhang is developing the servo power-supply PCB. A replacement servo is expected to extend the steering range; on-vehicle steering response and lane-assist behavior have not yet been demonstrated.</p></div></div>
       </section>
       <section class="case-section" aria-labelledby="autonomy-title">
-        <div class="case-section-heading"><p class="eyebrow">05 / LANE ASSIST + AUTONOMOUS VEHICLE</p><div><h2 id="autonomy-title">Connecting steering, sensing, and processing.</h2><p>The lane-assist system is still being integrated. The current architecture pairs the visible bench-tested steering mechanism with a camera input under selection and Raspberry Pi processing. The A121 radar board is a separate DEV proximity-sensing effort; it remains in design review.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">05 / LANE ASSIST + AUTONOMOUS VEHICLE</p><div><h2 id="autonomy-title">Connecting steering, sensing, and processing.</h2><p>The lane-assist system is still being integrated. The current architecture pairs the visible bench-tested steering mechanism with a camera input under selection and Raspberry Pi processing. The A121 radar board is a separate DEV proximity-sensing effort; its design is ready for fabrication.</p></div></div>
         <div class="case-review-grid"><div><span class="mono">CURRENT EVIDENCE</span><p>Steering actuation produces visible motion on the bench. Its range is currently limited by the available servo.</p></div><div><span class="mono">NEXT INTEGRATION</span><p>Complete camera selection, install the replacement servo and servo-supply board, and evaluate steering response in the vehicle. No autonomous lane-following result is claimed yet.</p></div></div>
       </section>
     </div>
   </main>
-  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="../assets/David_John_Resume_Nov2026.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="../assets/David_John_Resume_Dec2026.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
   <script src="../script.js" defer></script>
 </body>
 </html>
