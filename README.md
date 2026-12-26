@@ -1,4 +1,4 @@
-# David John — Engineering Portfolio
+# David John - Engineering Portfolio
 
 A responsive personal engineering portfolio built with semantic HTML, CSS, and a tiny JavaScript file. No build step or framework required.
 
