@@ -46,6 +46,15 @@ The portfolio is published at https://reallybigshoe.github.io/engineering-portfo
 - Source links are included for the needle actuator, torsion controller, magnetometer, and Maglev development snapshot, plus the existing DEV telemetry and wheel-legged robot repositories.
 - Onshape public viewing permissions have not been verified; the links retain the exact supplied document, workspace, and element IDs.
 
+## Résumé versions
+
+Every page links two current one-page résumés:
+
+- Mechanical design: `assets/David_John_Resume_Mechanical_Design_Dec2026.pdf`
+- Electronics design: `assets/David_John_Resume_Electronic_Design_Dec2026.pdf`
+
+The earlier `David_John_Resume_Nov2026.pdf` and `David_John_Resume_Dec2026.pdf` stay in `assets/` so existing external links keep working.
+
 ## Source repositories
 
 - [needle actuator code](https://github.com/ReallyBigShoe/ni-lab-needle-actuator)

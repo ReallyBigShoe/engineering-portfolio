@@ -239,3 +239,10 @@
   .project-grid{grid-template-columns:minmax(0,1fr)}
   .project-info h3{font-size:20px}
 }
+
+/* Paired mechanical / electronics resume links. */
+.resume-links{display:inline-flex;flex-wrap:wrap;gap:10px 22px}
+.hero-actions .text-link{display:inline-flex;align-items:center;min-height:44px}
+.site-footer,.footer-links,.case-footer{flex-wrap:wrap}
+.site-footer{gap:22px}
+.footer-links{row-gap:10px}
