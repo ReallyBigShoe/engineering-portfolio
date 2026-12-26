@@ -62,3 +62,13 @@ Specific project titles and the Ni Lab / DEV engineering summaries emphasize req
 ## Component drawing library
 
 `drawings.html` contains nine enlarged sheet previews, public PDF downloads, and native Onshape drawing links. PLA/FDM notes include proposed general tolerances and first-print fit verification. The Potato Head case study now records the owner's confirmation that the prototype was printed in PLA and considered injection moulding. Each drawing covers one representative part with selected nominal dimensions.
+
+## Revision B interface studies
+
+The drone mount, power-supply enclosure, and torsion bracket now carry associative, model-derived functional dimensions in their native Onshape drawings and exported PDFs. No part geometry was altered. The gallery leads with these three sheets and retains all nine components.
+
+- **Drone:** Two bores Ø7.42; Bore pitch 66.22; Left bore centre offsets 22.46 and 12.99; Shown concentric seat Ø16.68 (mm).
+- **Bench power supply:** Outer post centre pitches 194.17 and 158.62; Post centre offsets 37.73 and 10.69; Shown post bore Ø3.4; Internal column pitch 86 and offset 21.05; Internal row offset 5.64 and pitches 55.7, 35.94, 55.7 (mm).
+- **Torsion machine:** Main bores Ø31 and Ø30.6; Main bore centre pitch 61.1; Main bore axis offsets 51.3 and 51.5; Mounting centre pitches 89.25 and 157.08; Shown mounting bore Ø8.5; Mounting centre edge offsets 6.67 and 7.06 (mm).
+
+Hole diameters are attributed only to measured features; no unverified repeated-hole, threaded-fit, bearing-fit, or press-fit callout has been added. General print tolerances remain proposed targets requiring first-print verification. These sheets are selected-interface prototype studies, not fully defined manufacturing releases.
