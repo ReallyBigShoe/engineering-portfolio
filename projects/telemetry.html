@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
-  <meta name="description" content="Duke Electric Vehicles telemetry, radar sensing, and early-stage lane-assist/autonomous vehicle work by David John.">
-  <title>Vehicle Electronics &amp; Autonomy — David John</title>
+  <meta name="description" content="David John’s Duke Electric Vehicles work: ESP32/LoRa telemetry tested to about 0.5 mile, an A121 radar PCB in design review, and a bench-tested steering prototype.">
+  <title>Vehicle Telemetry, Radar PCB &amp; Steering — David John</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -23,9 +23,9 @@
       <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
       <p class="eyebrow">VEHICLE ELECTRONICS / DUKE ELECTRIC VEHICLES</p>
       <h1>Vehicle telemetry, radar electronics, and steering hardware.</h1>
-      <p class="case-dek">My Duke Electric Vehicles work spans a tested ESP32/LoRa telemetry link, a physical steering mechanism for the lane-assist project, and an A121 radar board in Altium. I own substantial embedded, electronics, and CAD work within a larger team; the car’s autonomous-control system remains in development.</p>
+      <p class="case-dek">Within the Duke Electric Vehicles team, I built the electronics and firmware for a tested ESP32/LoRa telemetry link, designed an A121 radar board in Altium, and modeled most of a steering mechanism for the lane-assist project. The car’s autonomous-control system remains in development.</p>
       <div class="case-tags"><span>WIRELESS TELEMETRY</span><span>STEERING MECHANISM</span><span>RADAR PCB</span><span>LANE ASSIST / AUTONOMY</span></div>
-      <dl class="case-facts"><div><dt>My role</dt><dd>Telemetry electronics and firmware; lane-assist CAD/electronics; radar PCB design</dd></div><div><dt>Team</dt><dd>Duke Electric Vehicles · Electrical subteam</dd></div><div><dt>Dates</dt><dd>Sep 2025–present</dd></div><div><dt>Status</dt><dd>Telemetry link tested to 0.5 mile; steering motion visible but range-limited by the available servo; radar PCB in design review</dd></div></dl>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Telemetry electronics and firmware; lane-assist CAD/electronics; radar PCB design</dd></div><div><dt>Team</dt><dd>Duke Electric Vehicles · Electrical subteam</dd></div><div><dt>Dates</dt><dd>Sep 2025–present</dd></div><div><dt>Status</dt><dd>Telemetry link tested to about 0.5 mile; steering motion visible but range-limited by the available servo; radar PCB in design review</dd></div></dl>
     </section>
     <div class="case-content section-wrap">
       <section class="engineering-summary" aria-labelledby="engineering-summary-title">
@@ -38,10 +38,10 @@
         </dl>
       </section>
       <section class="case-section" aria-labelledby="architecture-title">
-        <div class="case-section-heading"><p class="eyebrow">01 / SYSTEM OVERVIEW</p><div><h2 id="architecture-title">Two endpoints, one feedback loop.</h2><p>The car-side enclosure sends telemetry to a receiver that plugs into a laptop. The laptop interface presents the data and provides a path to transmit the safety acceleration-kill command back toward the car.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">01 / SYSTEM OVERVIEW</p><div><h2 id="architecture-title">Send vehicle data to a laptop receiver.</h2><p>The car-side enclosure sends telemetry to a receiver that plugs into a laptop. The laptop interface presents the data and provides a path to transmit the safety acceleration-kill command back toward the car.</p></div></div>
         <div class="case-gallery two-up">
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-car-housing.jpg" alt="Pink printed car-side telemetry housing with its antenna" loading="lazy" decoding="async"></div><figcaption><span class="mono">CAR SIDE / ENCLOSURE</span><span>The pink housing mounts on the vehicle.</span></figcaption></figure>
-          <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-dashboard.png" alt="Custom telemetry user interface showing vehicle status panels and sensor data" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER INTERFACE / DASHBOARD</span><span>Custom laptop interface for viewing transmitted vehicle data.</span></figcaption></figure>
+          <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-dashboard.png" alt="Custom telemetry user interface showing vehicle status panels and sensor data" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER INTERFACE / DASHBOARD</span><span>Laptop interface for viewing transmitted vehicle data. Live graphs and logged-data interface by teammates Anya Krislav and Andrew Chen.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-user-end-case.jpg" alt="Closed laptop-connected telemetry receiver enclosure with antenna" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER END / ENCLOSURE</span><span>Receiver unit that connects to the laptop.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/telemetry-user-end-open.jpg" alt="Open user-end telemetry receiver showing its internal electronics" loading="lazy" decoding="async"></div><figcaption><span class="mono">USER END / INTERNALS</span><span>Electronics inside the receiver enclosure.</span></figcaption></figure>
         </div>
@@ -76,7 +76,7 @@
       </section>
     </div>
   </main>
-  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="../assets/David_John_Resume_Nov2026.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
   <script src="../script.js" defer></script>
 </body>
 </html>

@@ -23,11 +23,12 @@
       <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
       <p class="eyebrow">ELECTRICAL + MECHANICAL / DUKE AERO / LIQUID PROPULSION</p>
       <h1>Propulsion electronics and quick-disconnect mechanisms.</h1>
-      <p class="case-dek">I’m on both the electrical and mechanical teams. My electrical contributions include PCB layout/routing for the Prometheus actuation board, selected schematic and component work on the ENO V2.0 sampling board, and its PCB mount. Mechanically, I specified quick-disconnect interfaces and adjusted fluid-QD and assembly geometry.</p>
+      <p class="case-dek">I contribute to both the electrical and mechanical teams: PCB placement and routing for a shared actuation board, selected work on an engine-sampling board, and the interfaces for prelaunch quick disconnects. Teammates’ work is credited in each section.</p>
       <div class="case-tags"><span>SCHEMATIC DESIGN</span><span>PCB LAYOUT</span><span>ENGINE SENSING</span><span>QUICK DISCONNECTS</span><span>MECHANISM TESTING</span></div>
-      <dl class="case-facts"><div><dt>My role</dt><dd>Electrical and mechanical team contributor</dd></div><div><dt>Team</dt><dd>Duke AERO · Liquid Propulsion</dd></div><div><dt>Dates</dt><dd>Feb 2026–present</dd></div><div><dt>Status</dt><dd>Board design, quick-disconnect testing, and deluge documentation</dd></div></dl>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Electrical and mechanical team contributor</dd></div><div><dt>Team</dt><dd>Duke AERO · Liquid Propulsion</dd></div><div><dt>Dates</dt><dd>Feb 2026–present</dd></div><div><dt>Status</dt><dd>Actuation board awaiting bring-up; quick-disconnect release-force and cycle-life tests pending; deluge documentation complete for handoff</dd></div></dl>
       <nav class="case-toc" aria-label="On this page">
         <p class="eyebrow">ON THIS PAGE</p>
+        <a class="summary-jump" href="#engineering-summary-title">Start with the engineering summary <span aria-hidden="true">↓</span></a>
         <ol>
           <li><a href="#board-title"><span aria-hidden="true">01</span>Actuation board</a></li>
           <li><a href="#power-title"><span aria-hidden="true">02</span>Power conversion</a></li>
@@ -39,6 +40,15 @@
       </nav>
     </section>
     <div class="case-content section-wrap">
+      <section class="engineering-summary" aria-labelledby="engineering-summary-title">
+        <h2 id="engineering-summary-title">Engineering summary</h2>
+        <dl>
+          <div><dt>Requirement</dt><dd>Drive fuel-mixing pumps and prelaunch line-disconnect mechanisms, and sample engine temperature, pressure, and load-cell signals.</dd></div>
+          <div><dt>My contribution</dt><dd>Actuation-board placement, connector models, and trace routing; selected sampling-board schematic sections, thermocouple specification, and PCB mount; electrical quick-disconnect connection, angle, and position.</dd></div>
+          <div><dt>Design decision</dt><dd>Mount the XT60 panel connector so release force is carried by the structure rather than the wire leads; I compared a panel opening with a screw-fastened bracket.</dd></div>
+          <div><dt>Evidence + next validation</dt><dd>Routed layouts, schematics, and CAD are shown below. Board bring-up, release-force and cycle-life tests, sensor calibration, and engine-test validation remain ahead.</dd></div>
+        </dl>
+      </section>
       <section class="case-section" aria-labelledby="board-title">
         <div class="case-section-heading"><p class="eyebrow">01 / ACTUATION BOARD</p><div><h2 id="board-title">Route a shared actuation design into a board.</h2><p>The Prometheus board supports fuel-mixing pumps and prelaunch line-disconnect mechanisms. I collaborated with Aiden Khanna on component specification—including the servos—and the schematic. Ben Wang handled the buck-converter section. I worked on PCB placement and trace routing, including connector models; Aiden entered most of the component models, and team lead Michael Danley reviewed and adjusted the layout. The board is still awaiting bring-up.</p></div></div>
         <div class="case-gallery two-up">
@@ -63,7 +73,7 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="qd-title">
-        <div class="case-section-heading"><p class="eyebrow">04 / QUICK-DISCONNECT MECHANISMS</p><div><h2 id="qd-title">Make the disconnects survive alignment, pull, and clearance constraints.</h2><p>On the mechanical team, I contribute to both fluid and electrical quick disconnects used before launch. I specified the electrical QD connection, angle, and position, and adjusted the fluid QD to fit the same assembly constraints. For the electrical disconnect, I worked through how to mount an XT60 panel connector so release force is carried by the structure rather than the wire leads, comparing a panel opening with a screw-fastened bracket. I also supported component specification and mechanism testing in the assembly context. Release-force and cycle-life testing remain pending.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">04 / QUICK-DISCONNECT MECHANISMS</p><div><h2 id="qd-title">Design the disconnects around alignment, pull, and clearance constraints.</h2><p>On the mechanical team, I contribute to both fluid and electrical quick disconnects used before launch. I specified the electrical QD connection, angle, and position, and adjusted the fluid QD to fit the same assembly constraints. For the electrical disconnect, I worked through how to mount an XT60 panel connector so release force is carried by the structure rather than the wire leads, comparing a panel opening with a screw-fastened bracket. I also supported component specification and mechanism testing in the assembly context. Release-force and cycle-life testing remain pending.</p></div></div>
         <div class="case-gallery two-up">
           <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-qd-tank-assembly-cad.jpg" target="_blank" rel="noreferrer"><img src="../assets/images/aero-qd-tank-assembly-cad.jpg" alt="CAD assembly showing liquid propulsion tanks with quick-disconnect mechanisms mounted near the tank interfaces" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">QUICK DISCONNECTS / TANK ASSEMBLY</span><span>Assembly context for the fluid and electrical connections. Open image to zoom.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><a href="../assets/images/aero-qd-mechanism-cad.jpg" target="_blank" rel="noreferrer"><img src="../assets/images/aero-qd-mechanism-cad.jpg" alt="CAD close-up of a quick-disconnect mechanism and its supporting bracket" loading="lazy" decoding="async"></a></div><figcaption><span class="mono">QUICK DISCONNECT / MECHANISM DETAIL</span><span>Close-up view of the supporting mechanism and mounting geometry. Open image to zoom.</span></figcaption></figure>
@@ -82,7 +92,7 @@
       </section>
     </div>
   </main>
-  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="../assets/David_John_Resume_Nov2026.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
   <script src="../script.js" defer></script>
 </body>
 </html>

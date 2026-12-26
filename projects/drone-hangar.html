@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f1e9">
-  <meta name="description" content="David John’s drone project: a 3D-printed ducted quadcopter chassis, flight-electronics bench work, and a separate docking hangar. ESP32 integration is in progress.">
+  <meta name="description" content="David John’s drone project: a 3D-printed ducted quadcopter flown manually for about 3–4 minutes per flight, and a separate docking-hangar prototype. Autonomous docking is in development.">
   <title>Drone Chassis &amp; Hangar — David John</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,13 +26,22 @@
       <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
       <p class="eyebrow">DRONE HARDWARE / INDEPENDENT PROJECT</p>
       <h1>Ducted quadcopter airframe and docking-hangar prototype.</h1>
-      <p class="case-dek">I designed and printed a ducted quadcopter and a separate docking hangar. The drone has flown manually for roughly 3–4 minutes per flight. Betaflight tuning improved yaw tracking and reduced motor saturation. ESP32-to-flight-controller integration and autonomous docking remain unfinished.</p>
+      <p class="case-dek">I designed and printed a ducted quadcopter and a separate docking hangar. The drone flies manually; ESP32-to-flight-controller integration and autonomous docking remain unfinished.</p>
       <div class="case-tags"><span>CAD / ONSHAPE</span><span>3D PRINTING</span><span>FLIGHT ELECTRONICS</span><span>IN PROGRESS</span></div>
       <dl class="case-facts"><div><dt>My role</dt><dd>Airframe/hangar CAD and printing; flight-electronics assembly, wiring, and tuning</dd></div><div><dt>Team</dt><dd>Independent project · Laserbeak</dd></div><div><dt>Drone mass</dt><dd>340 g all-up. CAD airframe estimate: about 237 g.</dd></div><div><dt>Flight battery</dt><dd>Tattu 850 mAh, 3S 75C LiPo with XT30 connector (11.1 V nominal)</dd></div><div><dt>Flight time</dt><dd>About 3–4 minutes per flight, approximate</dd></div><div><dt>Status</dt><dd>Manual flight demonstrated; autonomous integration and docking in progress</dd></div></dl>
     </section>
     <div class="case-content section-wrap">
+      <section class="engineering-summary" aria-labelledby="engineering-summary-title">
+        <h2 id="engineering-summary-title">Engineering summary</h2>
+        <dl>
+          <div><dt>Goal</dt><dd>A 3D-printed ducted quadcopter, with a separate hangar intended for autonomous docking and charging.</dd></div>
+          <div><dt>Design decisions</dt><dd>Reversed motor rotation and set 50% voltage-sag compensation in Betaflight to address yaw tracking and motor saturation.</dd></div>
+          <div><dt>Current evidence</dt><dd>Manual flights of about 3–4 minutes at 340 g all-up. Yaw tracking improved and motor saturation fell after tuning; neither has been quantified. The hangar is printed but shown unassembled.</dd></div>
+          <div><dt>Next validation</dt><dd>Resolve the ESP32-to-flight-controller link, quantify flight performance, and integrate charging and docking hardware.</dd></div>
+        </dl>
+      </section>
       <section class="case-section" aria-labelledby="chassis-title">
-        <div class="case-section-heading"><p class="eyebrow">01 / DRONE CHASSIS</p><div><h2 id="chassis-title">A compact frame around the rotors.</h2><p>These photos show the orange drone chassis from two stages: the printed frame and a fit check with motors and other components installed.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">01 / DRONE CHASSIS</p><div><h2 id="chassis-title">A compact frame around the rotors.</h2><p>I modeled the ducted frame in Onshape and 3D printed it. The photos show two stages: the bare printed frame, then a fit check with motors and other components installed.</p></div></div>
         <p class="project-resources"><a class="cad-link" href="https://cad.onshape.com/documents/779907e36156a4dcf0023f3d/w/a7384e88dbea6f6a69d3ee37/e/f848c9f551bca21d5a08393a" target="_blank" rel="noopener noreferrer" aria-label="View drone CAD in Onshape (opens in a new tab)">View drone CAD in Onshape <span aria-hidden="true">↗</span></a>
           <a class="source-link" href="../assets/drawings/drone-mount.pdf" target="_blank" rel="noopener noreferrer">Drawing PDF <span aria-hidden="true">↗</span></a>
           <a class="source-link" href="../drawings.html#drone-mount">Preview drawing <span aria-hidden="true">↗</span></a></p>
@@ -69,7 +78,7 @@
       </section>
     </div>
   </main>
-  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
+  <footer class="case-footer section-wrap"><a href="../index.html#work">← All selected work</a><a href="../assets/David_John_Resume_Nov2026.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a><a href="mailto:david.john@duke.edu">David John · Duke University</a></footer>
   <script src="../script.js" defer></script>
 </body>
 </html>
