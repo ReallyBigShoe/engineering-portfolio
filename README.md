@@ -58,3 +58,7 @@ The portfolio is published at https://reallybigshoe.github.io/engineering-portfo
 ## Engineering application pass
 
 Specific project titles and the Ni Lab / DEV engineering summaries emphasize requirements, personal contributions, design decisions, demonstrated results, and remaining validation. Maglev is consistently identified as prototype hardware and a planned full feedback loop. New measurements or manufacturing drawings have not been invented.
+
+## Component drawing library
+
+`drawings.html` contains nine enlarged sheet previews, public PDF downloads, and native Onshape drawing links. PLA/FDM notes include proposed general tolerances and first-print fit verification. The Potato Head case study now records the owner's confirmation that the prototype was printed in PLA and considered injection moulding. Each drawing covers one representative part with selected nominal dimensions.
