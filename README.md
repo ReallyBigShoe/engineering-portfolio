@@ -57,7 +57,7 @@ The portfolio is published at https://reallybigshoe.github.io/engineering-portfo
 
 ## Engineering application pass
 
-Specific project titles and the Ni Lab / DEV engineering summaries emphasize requirements, personal contributions, design decisions, demonstrated results, and remaining validation. Maglev is consistently identified as prototype hardware and a planned full feedback loop. New measurements or manufacturing drawings have not been invented.
+Specific project titles and the Ni Lab, DEV, AERO, drone, and Maglev engineering summaries emphasize requirements, personal contributions, design decisions, demonstrated results, and remaining validation. Maglev is consistently identified as prototype hardware and a planned full feedback loop. New measurements or manufacturing drawings have not been invented.
 
 ## Component drawing library
 
