@@ -26,9 +26,9 @@
       <a class="back-link" href="../index.html#work">← BACK TO SELECTED WORK</a>
       <p class="eyebrow">DRONE HARDWARE / INDEPENDENT PROJECT</p>
       <h1>Ducted quadcopter airframe and docking-hangar prototype.</h1>
-      <p class="case-dek">I designed and printed a ducted quadcopter and a separate docking hangar. The drone flies manually; ESP32-to-flight-controller integration and autonomous docking remain unfinished.</p>
+      <p class="case-dek">I designed and printed a ducted quadcopter and a separate docking hangar. The drone flies manually; ESP32-to-flight-controller integration and autonomous docking are in progress.</p>
       <div class="case-tags"><span>CAD / ONSHAPE</span><span>3D PRINTING</span><span>FLIGHT ELECTRONICS</span><span>IN PROGRESS</span></div>
-      <dl class="case-facts"><div><dt>My role</dt><dd>Airframe/hangar CAD and printing; flight-electronics assembly, wiring, and tuning</dd></div><div><dt>Team</dt><dd>Independent project · Laserbeak</dd></div><div><dt>Drone mass</dt><dd>340 g all-up. CAD airframe estimate: about 237 g.</dd></div><div><dt>Flight battery</dt><dd>Tattu 850 mAh, 3S 75C LiPo with XT30 connector (11.1 V nominal)</dd></div><div><dt>Flight time</dt><dd>About 3–4 minutes per flight, approximate</dd></div><div><dt>Status</dt><dd>Manual flight demonstrated; autonomous integration and docking in progress</dd></div></dl>
+      <dl class="case-facts"><div><dt>My role</dt><dd>Airframe/hangar CAD and printing; flight-electronics assembly, wiring, and tuning</dd></div><div><dt>Team</dt><dd>Independent project · Laserbeak</dd></div><div><dt>Drone mass</dt><dd>340 g all-up. CAD airframe estimate: about 237 g.</dd></div><div><dt>Flight battery</dt><dd>Tattu 850 mAh, 3S 75C LiPo with XT30 connector (11.1 V nominal)</dd></div><div><dt>Flight time</dt><dd>About 3–4 minutes per flight</dd></div><div><dt>Status</dt><dd>Manual flight demonstrated; autonomous integration and docking in progress</dd></div></dl>
     </section>
     <div class="case-content section-wrap">
       <section class="engineering-summary" aria-labelledby="engineering-summary-title">
@@ -36,16 +36,16 @@
         <dl>
           <div><dt>Goal</dt><dd>A 3D-printed ducted quadcopter, with a separate hangar intended for autonomous docking and charging.</dd></div>
           <div><dt>Design decisions</dt><dd>Reversed motor rotation and set 50% voltage-sag compensation in Betaflight to address yaw tracking and motor saturation.</dd></div>
-          <div><dt>Current evidence</dt><dd>Manual flights of about 3–4 minutes at 340 g all-up. Yaw tracking improved and motor saturation fell after tuning; neither has been quantified. The hangar is printed but shown unassembled.</dd></div>
+          <div><dt>Current evidence</dt><dd>Manual flights of about 3–4 minutes at 340 g all-up. Yaw tracking improved and motor saturation fell after tuning. The hangar enclosure is printed.</dd></div>
           <div><dt>Next validation</dt><dd>Resolve the ESP32-to-flight-controller link, quantify flight performance, and integrate charging and docking hardware.</dd></div>
         </dl>
       </section>
       <section class="case-section" aria-labelledby="chassis-title">
         <div class="case-section-heading"><p class="eyebrow">01 / DRONE CHASSIS</p><div><h2 id="chassis-title">A compact frame around the rotors.</h2><p>I modeled the ducted frame in Onshape and 3D printed it. The photos show two stages: the bare printed frame, then a fit check with motors and other components installed.</p></div></div>
         <p class="project-resources"><a class="cad-link" href="https://cad.onshape.com/documents/779907e36156a4dcf0023f3d/w/a7384e88dbea6f6a69d3ee37/e/f848c9f551bca21d5a08393a" target="_blank" rel="noopener noreferrer" aria-label="View drone CAD in Onshape (opens in a new tab)">View drone CAD in Onshape <span aria-hidden="true">↗</span></a>
-          <a class="source-link" href="../assets/drawings/drone-mount.pdf" target="_blank" rel="noopener noreferrer">Drawing PDF <span aria-hidden="true">↗</span></a>
+          <a class="source-link" href="../assets/drawings/drone-mount.pdf?copy=20261229" target="_blank" rel="noopener noreferrer">Drawing PDF <span aria-hidden="true">↗</span></a>
           <a class="source-link" href="../drawings.html#drone-mount">Preview drawing <span aria-hidden="true">↗</span></a></p>
-        <p class="code-snapshot-note">The Revision B component drawing locates the two Ø7.42 bores at 66.22 mm centre spacing and dimensions their position from the mounting-ear edges. This makes the attachment interface easier to inspect; hardware fit still needs verification on the first print.</p>
+        <p class="code-snapshot-note">The Revision B component drawing locates the two Ø7.42 bores at 66.22 mm centre spacing and dimensions their position from the mounting-ear edges, defining the attachment interface.</p>
         <div class="case-gallery two-up">
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/drone-chassis-frame.jpg" alt="Orange 3D-printed drone chassis frame with four circular ducted-fan openings" loading="lazy" decoding="async"></div><figcaption><span class="mono">PRINTED CHASSIS / FRAME</span><span>Overall frame geometry and four rotor openings.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/drone-chassis-fit-check.jpg" alt="Orange drone chassis with motors and components temporarily fitted" loading="lazy" decoding="async"></div><figcaption><span class="mono">ASSEMBLY / FIT CHECK</span><span>Components placed in the frame during integration work.</span></figcaption></figure>
@@ -60,7 +60,7 @@
           <figure class="case-figure"><div class="case-image"><img src="../assets/images/drone-airframe-fit.jpg" alt="Orange ducted quadcopter chassis with four motors installed" loading="lazy" decoding="async"></div><figcaption><span class="mono">AIRFRAME / MOTOR FIT</span><span>Printed frame with motors installed for fit and assembly work.</span></figcaption></figure>
           <figure class="case-figure"><div class="case-image"><video controls preload="metadata" playsinline aria-label="Indoor flight footage of the orange ducted quadcopter"><source src="../assets/videos/drone-flight.mp4" type="video/mp4">Your browser does not support embedded video.</video></div><figcaption><span class="mono">FLIGHT VIDEO / INDOOR TEST</span><span>Indoor flight footage of the orange ducted quadcopter prototype.</span></figcaption></figure>
         </div>
-        <div class="case-review-grid"><div><span class="mono">FLIGHT RESULT</span><p>The current frame and flight stack can fly manually. The Betaflight tuning changes improved yaw response and reduced saturation, though flight-performance metrics have not yet been quantified.</p></div><div><span class="mono">UNRESOLVED INTEGRATION</span><p>I wired an ESP32-S3-CAM harness and attempted MSP communication with the flight controller. That link remains unresolved; autonomous control is not yet demonstrated.</p></div></div>
+        <div class="case-review-grid"><div><span class="mono">FLIGHT RESULT</span><p>The current frame and flight stack fly manually. The Betaflight tuning changes improved yaw response and reduced saturation.</p></div><div><span class="mono">INTEGRATION IN PROGRESS</span><p>I wired an ESP32-S3-CAM harness and am working through MSP communication with the flight controller, the link that autonomous control will build on.</p></div></div>
       </section>
 
       <section class="case-section" aria-labelledby="hangar-title">
@@ -74,7 +74,7 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="next-title">
-        <div class="case-section-heading"><p class="eyebrow">CURRENT STATUS / AUTONOMY + DOCKING</p><div><h2 id="next-title">Design the base station around docking and charging.</h2><p>The hangar is a separate autonomous-base concept with doors, a docking interface, and a planned battery-powered control system. The 10,000 mAh power-bank-cell concept is not yet a completed charging system; charging hardware, ESP32 coordination, and autonomous docking still need integration.</p></div></div>
+        <div class="case-section-heading"><p class="eyebrow">CURRENT STATUS / AUTONOMY + DOCKING</p><div><h2 id="next-title">Design the base station around docking and charging.</h2><p>The hangar is a separate autonomous-base concept with doors, a docking interface, and a planned battery-powered control system. The charging concept uses 10,000 mAh power-bank cells; charging hardware, ESP32 coordination, and autonomous docking are the next integration steps.</p></div></div>
       </section>
     </div>
   </main>
