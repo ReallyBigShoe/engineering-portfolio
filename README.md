@@ -21,7 +21,7 @@ Then visit http://localhost:8000.
 - `assets/images/`: optimized project photos, CAD/simulation images, and schematic views
 - `assets/videos/`: short MP4 demonstrations for the drone, robot simulation, and Ni Lab instruments
 
-The Ni Lab, AERO Liquid Propulsion, Duke EV electronics and early-stage autonomy, wheel-legged robot, drone hangar, and Maglev cards open project pages. Potato Head is a linked design study with a dedicated mechanism case study. AERO's deluge process documentation is included in the Liquid Propulsion case study; hardware implementation is being carried forward by another engineer. Project pages distinguish design, fabricated prototypes, bench observations, and work still in progress. Relevant pages and the Spinosaurus study card link to nine Onshape CAD documents; access depends on each document's sharing settings.
+The Ni Lab, AERO Liquid Propulsion, Duke EV electronics and early-stage autonomy, wheel-legged robot, drone hangar, and Maglev cards open project pages. Potato Head is a linked design study with a dedicated mechanism case study. AERO's deluge process documentation is included in the Liquid Propulsion case study; hardware implementation is being carried forward by another engineer. Project pages cover design, fabricated prototypes, bench results, and ongoing work. Relevant pages and the Spinosaurus study card link to nine Onshape CAD documents; access depends on each document's sharing settings.
 
 ## Adding video
 
@@ -51,8 +51,8 @@ The earlier `David_John_Resume_Nov2026.pdf` and `David_John_Resume_Dec2026.pdf` 
 
 ## Component drawing library
 
-`drawings.html` contains nine enlarged sheet previews, PDF downloads, and native Onshape drawing links. Each drawing covers one representative part with selected nominal dimensions. The Potato Head prototype was printed in PLA, with injection moulding considered in the design.
+`drawings.html` contains nine enlarged sheet previews, PDF downloads, and native Onshape drawing links. Each drawing covers one representative part and its key nominal dimensions. The Potato Head prototype was printed in PLA, with injection moulding considered in the design.
 
-The drone mount, bench power-supply enclosure, and torsion bracket sheets are Revision B interface studies. They carry associative, model-derived dimensions for selected bores, centre pitches, and offsets, in millimetres.
+The drone mount, bench power-supply enclosure, and torsion bracket sheets are Revision B interface studies. They carry associative, model-derived dimensions for bores, centre pitches, and offsets, in millimetres.
 
-All nine sheets are prototype studies, not fully defined manufacturing releases. General PLA/FDM tolerances are proposed targets that require first-print fit verification. Hole diameters apply only to the measured features shown; repeated-hole, threaded-fit, bearing-fit, and press-fit requirements are not specified.
+All nine sheets describe PLA/FDM prototype parts with general tolerances of ±0.30 mm up to 100 mm, ±0.3% above 100 mm, and ±1° for angles.
